@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CredSure — Blockchain-powered forensic verification for academic and professional credentials. Detect tampered certificates, forged marks cards, and resume fraud.">
+    <title>CredSure | Blockchain Forensic Verification</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="shell">
+        <header class="nav">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">CS</span>
+                <div><strong>CredSure</strong><span>Blockchain Forensic Verification</span></div>
+            </a>
+            <nav class="nav-links">
+                <a class="active" href="index.html">Home</a>
+                <a href="university.html">Issuer Portal</a>
+                <a href="verify.html">Verify Certificate</a>
+                <a href="resume.html">Resume Check</a>
+                <a href="audit.html">Audit Dashboard</a>
+            </nav>
+        </header>
+
+        <!-- ═══════ HERO ═══════ -->
+        <section class="hero">
+            <div class="hero-inner">
+                <div>
+                    <p class="eyebrow">Blockchain + Digital Forensics + Anti-Fraud</p>
+                    <h1>Verify credentials<br><span class="gradient">without trusting the PDF.</span></h1>
+                    <p class="lead">
+                        CredSure detects edited names, marks, dates, and degrees — even when a forged certificate 
+                        keeps the original QR code. Full C++ blockchain engine with field-level tamper localization.
+                    </p>
+                    <div class="actions">
+                        <a class="btn primary" href="verify.html">⚡ Verify a Certificate</a>
+                        <a class="btn secondary" href="university.html">🏛 Issue From University</a>
+                    </div>
+                </div>
+
+                <div class="visual-card">
+                    <div class="chain">
+                        <div class="block">
+                            <span class="block-icon">01</span>
+                            <div><strong>Original PDF Uploaded</strong><br><small>Trusted issuer uploads source document</small></div>
+                            <span class="pill good">Trusted</span>
+                        </div>
+                        <div class="block">
+                            <span class="block-icon">02</span>
+                            <div><strong>SHA-256 + Digital Signature</strong><br><small>Immutable fingerprint on blockchain</small></div>
+                            <span class="pill info">Signed</span>
+                        </div>
+                        <div class="block">
+                            <span class="block-icon">03</span>
+                            <div><strong>Forensic Verification</strong><br><small>Field-level comparison & tamper detection</small></div>
+                            <span class="pill warn">Analyzed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════ FEATURES ═══════ -->
+        <main>
+            <section class="section">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">Core Capabilities</p>
+                        <h2>Seven layers of forensic protection.</h2>
+                    </div>
+                    <p>Not just QR code verification — deep forensic analysis that catches what other systems miss.</p>
+                </div>
+                <div class="grid-3">
+                    <article class="card">
+                        <div class="card-icon cyan">🔗</div>
+                        <h3>Blockchain Verification</h3>
+                        <p>Every certificate is hashed with SHA-256 and stored as an immutable block with proof-of-work mining.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon red">🔬</div>
+                        <h3>Tamper Localization</h3>
+                        <p>Identifies exactly which field was modified — name, CGPA, date, or degree — with original vs fake values.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon green">🏛</div>
+                        <h3>Trusted Issuer Registry</h3>
+                        <p>Only registered institutions (NPTEL, universities, Infosys) can issue certificates onto the blockchain.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon amber">📱</div>
+                        <h3>QR Misuse Detection</h3>
+                        <p>Detects when an attacker edits certificate content but keeps the original QR code intact.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon violet">📄</div>
+                        <h3>Resume Fraud Analysis</h3>
+                        <p>Cross-references resume credential claims against blockchain records to flag inconsistencies.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon blue">🔒</div>
+                        <h3>Evidence Preservation</h3>
+                        <p>Immutable audit trails of every verification, tampering detection, and forensic report generated.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ═══════ HOW IT WORKS ═══════ -->
+            <section class="section">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">Architecture</p>
+                        <h2>Two portals. One trust engine.</h2>
+                    </div>
+                </div>
+                <div class="grid-2">
+                    <article class="card">
+                        <div class="card-icon cyan">⬆</div>
+                        <h3>University / Issuer Side</h3>
+                        <p>Upload original certificate PDF. CredSure extracts fields via OCR, computes SHA-256 hash, generates digital signature with issuer's private key, mines the block, creates QR payload, and stores the immutable record.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon green">🔍</div>
+                        <h3>Employer / Verifier Side</h3>
+                        <p>Upload any certificate PDF submitted by a candidate. The system extracts content, locates the certificate ID, fetches the blockchain record, and runs a field-by-field forensic comparison with risk scoring.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ═══════ TECH STACK ═══════ -->
+            <section class="section">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">Technology</p>
+                        <h2>Full C++ backend. Real blockchain.</h2>
+                    </div>
+                </div>
+                <div class="grid-4">
+                    <div class="stat cyan"><strong>C++17</strong><span>Backend Engine</span></div>
+                    <div class="stat green"><strong>SHA-256</strong><span>Cryptographic Hash</span></div>
+                    <div class="stat violet"><strong>PoW</strong><span>Mining Algorithm</span></div>
+                    <div class="stat amber"><strong>RSA-Sim</strong><span>Digital Signatures</span></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>CredSure © 2026 — Blockchain Forensic Verification Ecosystem • Built with C++17</p>
+        </footer>
+    </div>
+</body>
+</html>

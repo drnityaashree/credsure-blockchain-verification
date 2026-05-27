@@ -1,0 +1,19 @@
+CredSure Forensic Verification Report
+Certificate ID: INFOSYS-2026-504D38C3
+Timestamp: 2026-05-25T14:15:32
+Decision: TAMPERED: one or more forensic verification checks failed.
+Authentic: NO
+Blockchain Valid: YES
+Hash Matched: NO
+Signature Valid: NO
+Risk Score: 65%
+
+Summary: Field-level deviations prove the uploaded document was modified after issuance.
+
+Field-Level Differences
+- Student Name
+  Original: NITYAASHREE D R
+  Uploaded: KISHAN N LAD
+- PDF SHA256 Hash
+  Original: b82b3f4faefe961e6ccbaf165fef14890896d1d9a724eea51544810ff179fba4
+  Uploaded: 8aa3be1f89f1d831f6e46204606a343351dd82f051829f991d4cf8b4a345bf90

@@ -1,0 +1,22 @@
+CredSure Forensic Verification Report
+Certificate ID: BNMIT-2026-CSE-001
+Timestamp: 2026-05-16T20:12:57
+Decision: TAMPERED: one or more forensic verification checks failed.
+Authentic: NO
+Blockchain Valid: YES
+Hash Matched: NO
+Signature Valid: NO
+Risk Score: 95%
+
+Summary: Field-level deviations prove the uploaded document was modified after issuance.
+
+Field-Level Differences
+- Student Name
+  Original: Nityashree
+  Uploaded: Nitya Shree
+- GPA / Marks
+  Original: 9.80
+  Uploaded: 9.95
+- PDF SHA256 Hash
+  Original: 14df1853162dbde0bf987e2cb61120a83c6818cdbeb93733b01c09fac601ccf2
+  Uploaded: 22359c34f512ed9aeeadbffdbe66b1a90ed878000d9806010654635e0f9354ce

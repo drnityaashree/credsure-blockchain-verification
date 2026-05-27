@@ -1,0 +1,16 @@
+CredSure Forensic Verification Report
+Certificate ID: INFOSYS-2026-5D195DAD
+Timestamp: 2026-05-24T22:27:21
+Decision: TAMPERED: one or more forensic verification checks failed.
+Authentic: NO
+Blockchain Valid: YES
+Hash Matched: NO
+Signature Valid: NO
+Risk Score: 100%
+
+Summary: Certificate ID does not exist in the immutable ledger.
+
+Field-Level Differences
+- Certificate ID
+  Original: Not found in blockchain
+  Uploaded: INFOSYS-2026-5D195DAD

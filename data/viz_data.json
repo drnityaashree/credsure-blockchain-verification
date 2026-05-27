@@ -1,0 +1,9 @@
+{
+  "nodes": [
+    {"id": 0, "label": "Block #0", "hash": "77257793..."},
+    {"id": 1, "label": "Block #1", "hash": "13586078..."}
+  ],
+  "edges": [
+    {"from": 0, "to": 1}
+  ]
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset='UTF-8'>
+  <title>Certificate - Nityashree D R</title>
+  <link href='https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;600&display=swap' rel='stylesheet'>
+  <style>
+    body { font-family: 'Outfit', sans-serif; display: flex; justify-content: center; padding: 40px; background: #e9ecef; margin: 0; }
+    .certificate-container { background: white; padding: 20px; width: 900px; box-shadow: 0 20px 50px rgba(0,0,0,0.15); border-radius: 4px; }
+    .certificate { border: 12px solid #1a365d; padding: 60px 80px; position: relative; text-align: center; box-sizing: border-box; height: 100%; overflow: hidden; }
+    .certificate::before { content: ''; position: absolute; top: 8px; left: 8px; right: 8px; bottom: 8px; border: 2px solid #c5a971; pointer-events: none; }
+    .watermark { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-30deg); font-size: 150px; color: rgba(26, 54, 93, 0.03); font-weight: 700; font-family: 'Playfair Display', serif; z-index: 0; pointer-events: none; user-select: none; white-space: nowrap; }
+    .content { position: relative; z-index: 1; }
+    .header { color: #1a365d; font-family: 'Playfair Display', serif; font-size: 48px; margin-bottom: 5px; font-weight: 700; letter-spacing: 2px; }
+    .subtitle { font-size: 14px; color: #c5a971; margin-bottom: 50px; text-transform: uppercase; letter-spacing: 4px; font-weight: 600; }
+    .details { font-size: 18px; color: #4a5568; margin: 15px 0; font-weight: 300; }
+    .student-name { font-family: 'Playfair Display', serif; font-size: 46px; font-style: italic; color: #2d3748; margin: 25px 0; border-bottom: 1px solid #e2e8f0; display: inline-block; padding: 0 60px 10px; }
+    .degree-text { font-size: 24px; color: #1a365d; font-weight: 600; margin: 20px 0; }
+    .university-text { font-size: 20px; color: #4a5568; font-weight: 400; }
+    .bottom-section { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 60px; text-align: left; }
+    .hash-box { flex: 1; padding: 20px; background: rgba(247, 250, 252, 0.8); border-left: 4px solid #c5a971; border-radius: 0 8px 8px 0; }
+    .hash-title { font-size: 11px; text-transform: uppercase; color: #a0aec0; letter-spacing: 1px; margin-bottom: 5px; font-weight: 600; }
+    .hash-value { font-family: 'Courier New', monospace; font-size: 12px; color: #2d3748; word-break: break-all; }
+    .qr-section { margin-left: 40px; text-align: center; }
+    .qr-code { width: 120px; height: 120px; border: 4px solid white; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-radius: 8px; }
+    .qr-text { font-size: 10px; color: #718096; margin-top: 8px; text-transform: uppercase; letter-spacing: 1px; font-weight: 600; }
+    .footer { margin-top: 40px; font-size: 12px; color: #a0aec0; border-top: 1px solid #edf2f7; padding-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class='certificate-container'>
+    <div class='certificate'>
+      <div class='watermark'>VERIFIED</div>
+      <div class='content'>
+        <div class='header'>CRED-SURE</div>
+        <div class='subtitle'>Official Blockchain-Verified Record</div>
+        <p class='details'>This document serves as digital proof that</p>
+        <div class='student-name'>Nityashree D R</div>
+        <p class='details'>has successfully met the requirements for</p>
+        <div class='degree-text'>BE</div>
+        <div class='university-text'>issued by <b>BNMIT</b></div>
+        <div class='bottom-section'>
+          <div class='hash-box'>
+            <div class='hash-title'>Student ID</div>
+            <div class='hash-value' style='margin-bottom: 15px; font-family: "Outfit", sans-serif; font-size: 16px; font-weight: 600;'>116</div>
+            <div class='hash-title'>Blockchain Authentication Hash</div>
+            <div class='hash-value'>1358607881</div>
+          </div>
+          <div class='qr-section'>
+            <img src='https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=http://localhost:8080/frontend/verify.html?id=116&hash=1358607881' class='qr-code' alt='Verification QR Code' />
+            <div class='qr-text'>Scan to Verify</div>
+          </div>
+        </div>
+        <div class='footer'>This record is permanently etched into the CredSure Distributed Ledger.<br>To verify manually, enter the ID and Hash on the CredSure platform.</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

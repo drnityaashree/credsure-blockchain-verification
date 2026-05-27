@@ -1,0 +1,14 @@
+CredSure Forensic Verification Report
+Certificate ID: INFOSYS-2026-CSE-101
+Timestamp: 2026-05-23T19:56:00
+Decision: AUTHENTIC: blockchain, hash, signature, and fields match.
+Authentic: YES
+Blockchain Valid: YES
+Hash Matched: YES
+Signature Valid: YES
+Risk Score: 0%
+
+Summary: No forensic deviation found between uploaded certificate and blockchain record.
+
+Field-Level Differences
+- None

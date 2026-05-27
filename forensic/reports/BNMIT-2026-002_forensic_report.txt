@@ -1,0 +1,19 @@
+CredSure Forensic Verification Report
+Certificate ID: BNMIT-2026-002
+Timestamp: 2026-05-16T20:44:56
+Decision: TAMPERED: one or more forensic verification checks failed.
+Authentic: NO
+Blockchain Valid: YES
+Hash Matched: NO
+Signature Valid: NO
+Risk Score: 65%
+
+Summary: Field-level deviations prove the uploaded document was modified after issuance.
+
+Field-Level Differences
+- Student Name
+  Original: Nityashree D R
+  Uploaded: Fake Student
+- PDF SHA256 Hash
+  Original: 25e6df95c6807a28845adf2cd705a457fa0437e4d41197985849bde43d1bc6a0
+  Uploaded: 908358d31ca58bebd846ad1dafc9275c2520f7d6c6f8f18c6e5ad1023b1689f4

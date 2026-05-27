@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Certificate | CredSure</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="shell">
+        <header class="nav">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">CS</span>
+                <div><strong>CredSure</strong><span>Employer Verification Portal</span></div>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="university.html">Issuer Portal</a>
+                <a class="active" href="verify.html">Verify Certificate</a>
+                <a href="resume.html">Resume Check</a>
+                <a href="audit.html">Audit Dashboard</a>
+            </nav>
+        </header>
+
+        <main class="section">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">Digital Forensics & Document Integrity</p>
+                    <h2>Upload a certificate and run a real-time forensic integrity check.</h2>
+                </div>
+                <p>CredSure extracts structured content and QR signatures from uploaded PDF documents, recomputes the SHA-256 fingerprint, and runs field-by-field verification against the C++ blockchain ledger to instantly localize tampering.</p>
+            </div>
+
+            <div class="portal">
+                <!-- Dropzone -->
+                <div style="display: grid; gap: 20px;">
+                    <label class="upload-card" id="verifyDrop">
+                        <input id="verifyPdf" type="file" accept="application/pdf,.pdf">
+                        <div>
+                            <span class="upload-icon">🔍</span>
+                            <h2>Upload Certificate for Analysis</h2>
+                            <p class="muted">Drag and drop the candidate's PDF certificate here, or click to choose.</p>
+                            <span class="btn primary">Scan & Analyze PDF</span>
+                        </div>
+                    </label>
+
+                    <!-- Loading / Stepper Card -->
+                    <div class="card hidden" id="analysisCard">
+                        <h3>Forensic Investigation Steps</h3>
+                        <div class="chain" style="margin-top: 16px; padding: 0; gap: 12px;">
+                            <div class="block" id="analysis1" style="animation: none; opacity: 0.5;">
+                                <span class="block-icon">01</span>
+                                <div><strong>Reading Certificate Document</strong><br><small>Extracting text structure and fonts</small></div>
+                                <span class="pill info" id="analysis1Status">Waiting</span>
+                            </div>
+                            <div class="block" id="analysis2" style="animation: none; opacity: 0.5;">
+                                <span class="block-icon">02</span>
+                                <div><strong>Extracting QR & Verification Hash</strong><br><small>Scanning visual code references</small></div>
+                                <span class="pill info" id="analysis2Status">Waiting</span>
+                            </div>
+                            <div class="block" id="analysis3" style="animation: none; opacity: 0.5;">
+                                <span class="block-icon">03</span>
+                                <div><strong>Querying Immutable Ledger</strong><br><small>Looking up ID block in C++ ledger</small></div>
+                                <span class="pill info" id="analysis3Status">Waiting</span>
+                            </div>
+                            <div class="block" id="analysis4" style="animation: none; opacity: 0.5;">
+                                <span class="block-icon">04</span>
+                                <div><strong>Comparing Field Fingerprints</strong><br><small>Detecting name, cgpa, and date tampering</small></div>
+                                <span class="pill info" id="analysis4Status">Waiting</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analysis Summary Info Panel -->
+                <aside class="result-panel">
+                    <div class="result-card">
+                        <div class="status-title">
+                            <div>
+                                <p class="eyebrow">Trust Checks</p>
+                                <h3>Blockchain-Backed Forensic Verification</h3>
+                            </div>
+                            <span class="pill good">Active Node</span>
+                        </div>
+                        <div class="kv" style="margin-top: 14px;">
+                            <div>
+                                <span>Certificate ID check</span>
+                                <strong>Match unique block reference</strong>
+                            </div>
+                            <div>
+                                <span>Digital Signature check</span>
+                                <strong>Validate node private key signature</strong>
+                            </div>
+                            <div>
+                                <span>Tamper localization</span>
+                                <strong>Find exactly which field changed</strong>
+                            </div>
+                            <div>
+                                <span>QR code correlation</span>
+                                <strong>Verify embedded QR payload signature</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>For Forgery Demonstration</h3>
+                        <p class="muted" style="font-size: 13px; line-height: 1.65; margin-top: 10px;">
+                            <strong>Try the tampering flow:</strong><br>
+                            1. Issue a certificate using the Issuer Portal.<br>
+                            2. Intentionally modify the student name or CGPA using Canva, Photoshop, or an online PDF editor.<br>
+                            3. Upload the edited PDF here. CredSure will instantly flag the mismatch with the exact modifications!
+                        </p>
+                    </div>
+                </aside>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>CredSure © 2026 — Blockchain Forensic Verification Ecosystem • Built with C++17</p>
+        </footer>
+    </div>
+    <div id="toast" class="toast hidden"></div>
+    <script src="js/portal.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+CredSure Forensic Verification Report
+Certificate ID: NPTEL-ML-2026-001
+Timestamp: 2026-05-21T09:41:04
+Decision: AUTHENTIC: blockchain, hash, signature, and fields match.
+Authentic: YES
+Blockchain Valid: YES
+Hash Matched: YES
+Signature Valid: YES
+Risk Score: 0%
+
+Summary: No forensic deviation found between uploaded certificate and blockchain record.
+
+Field-Level Differences
+- None

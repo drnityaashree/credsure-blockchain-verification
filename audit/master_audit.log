@@ -1,0 +1,70 @@
+2026-05-16T20:39:15|BNMIT-2026-001|ISSUE_CERTIFICATE|ISSUED|0|127.0.0.1|Certificate issued, hashed, signed, mined, and QR payload generated.
+2026-05-16T20:39:48|BNMIT-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-16T20:40:21|BNMIT-2026-001|VERIFY_CERTIFICATE|TAMPERED|65|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-16T20:40:35|BNMIT-2026-001|VERIFY_CERTIFICATE|TAMPERED|100|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-16T20:41:25|BNMIT-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-16T20:44:29|BNMIT-2026-002|ISSUE_CERTIFICATE|ISSUED|0|127.0.0.1|Certificate issued, hashed, signed, mined, and QR payload generated.
+2026-05-16T20:44:56|BNMIT-2026-002|VERIFY_CERTIFICATE|TAMPERED|65|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-16T20:48:06|CERT-2026-001|ISSUE_CERTIFICATE|ISSUED|0|127.0.0.1|Certificate issued, hashed, signed, mined, and QR payload generated.
+2026-05-16T20:48:52|CERT-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-16T20:49:02|CERT-2026-001|VERIFY_CERTIFICATE|TAMPERED|65|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-20T20:28:49|NPTEL-ML-2026-001|ISSUE_CERTIFICATE|ISSUED|0|NPTEL|Trusted issuer NPTEL issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T20:31:04|NPTEL-ML-2026-001|ISSUE_CERTIFICATE|ISSUED|0|NPTEL|Trusted issuer NPTEL issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T20:31:16|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|TAMPERED|60|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-20T20:32:26|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-20T20:33:01|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|TAMPERED|65|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-20T20:52:45|NPTEL-ML-2026-001|ISSUE_CERTIFICATE|ISSUED|0|NPTEL|Trusted issuer NPTEL issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T20:54:02|NPTEL-ML-2026-001|ISSUE_CERTIFICATE|ISSUED|0|NPTEL|Trusted issuer NPTEL issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T20:54:11|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-20T20:54:28|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|TAMPERED|65|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-20T21:10:24|NPTEL-ML-2026-001|ISSUE_CERTIFICATE|ISSUED|0|NPTEL|Trusted issuer NPTEL issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T21:10:34|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-20T21:21:47|NPTEL-ML-2026-001|ISSUE_CERTIFICATE|ISSUED|0|NPTEL|Trusted issuer NPTEL issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T21:22:01|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-20T21:22:31|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|TAMPERED|65|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-20T21:34:12|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-20T21:34:30|NPTEL-ML-2026-001|ISSUE_CERTIFICATE|ISSUED|0|NPTEL|Trusted issuer NPTEL issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T21:54:45|NPTEL-ML-2026-001|ISSUE_CERTIFICATE|ISSUED|0|NPTEL|Trusted issuer NPTEL issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T21:55:09|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-20T21:55:36|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-20T21:55:57|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-20T23:20:55|PDF-2026-ANANYA|ISSUE_CERTIFICATE|ISSUED|0|BNMIT|Trusted issuer BNMIT issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T23:21:13|PDF-2026-ANANYA|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-20T23:23:30|PDF-2026-ANANYA|ISSUE_CERTIFICATE|ISSUED|0|BNMIT|Trusted issuer BNMIT issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T23:23:55|NPTEL-ML-2026-001|ISSUE_CERTIFICATE|ISSUED|0|NPTEL|Trusted issuer NPTEL issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T23:25:32|PDF-2026-ANANYA|ISSUE_CERTIFICATE|ISSUED|0|BNMIT|Trusted issuer BNMIT issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T23:25:34|NPTEL-ML-2026-001|ISSUE_CERTIFICATE|ISSUED|0|NPTEL|Trusted issuer NPTEL issued, hashed, signed, mined, and QR payload generated.
+2026-05-20T23:26:19|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|TAMPERED|60|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-20T23:26:22|PDF-2026-ANANYA|VERIFY_CERTIFICATE|TAMPERED|60|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-20T23:27:16|PDF-2026-ANANYA|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-20T23:27:17|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-21T09:39:41|NPTEL-ML-2026-001|ISSUE_CERTIFICATE|ISSUED|0|NPTEL|Trusted issuer NPTEL issued, hashed, signed, mined, and QR payload generated.
+2026-05-21T09:41:04|NPTEL-ML-2026-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-21T10:31:50|RESUME_ANALYSIS|MEDIUM|sample.txt|Trust=52|Risk=48|Verified=0
+2026-05-23T19:55:17|BNMIT-2026-CSE-001|ISSUE_CERTIFICATE|ISSUED|0|BNMIT|Trusted issuer BNMIT issued, hashed, signed, mined, and QR payload generated.
+2026-05-23T19:55:29|BNMIT-2026-CSE-001|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-23T19:55:45|BNMIT-2026-CSE-001|VERIFY_CERTIFICATE|TAMPERED|95|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-23T19:55:54|INFOSYS-2026-CSE-101|ISSUE_CERTIFICATE|ISSUED|0|INFOSYS|Trusted issuer Infosys issued, hashed, signed, mined, and QR payload generated.
+2026-05-23T19:56:00|INFOSYS-2026-CSE-101|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-24T21:47:58|RESUME_ANALYSIS|MEDIUM|Resume_Nityaashree_D_R_BNMIT.pdf|Trust=48|Risk=52|Verified=0
+2026-05-24T22:13:51|INFOSYS-2026-71796071|ISSUE_CERTIFICATE|ISSUED|0|INFOSYS|Trusted issuer Infosys issued, hashed, signed, mined, and QR payload generated.
+2026-05-24T22:14:20|INFOSYS-2026-71796071|ISSUE_CERTIFICATE|ISSUED|0|INFOSYS|Trusted issuer Infosys issued, hashed, signed, mined, and QR payload generated.
+2026-05-24T22:14:56|INFOSYS-2026-504D38C3|ISSUE_CERTIFICATE|ISSUED|0|INFOSYS|Trusted issuer Infosys issued, hashed, signed, mined, and QR payload generated.
+2026-05-24T22:15:21|INFOSYS-2026-504D38C3|VERIFY_CERTIFICATE|TAMPERED|80|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-24T22:16:49|INFOSYS-2026-504D38C3|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-24T22:18:20|INFOSYS-2026-504D38C3|ISSUE_CERTIFICATE|ISSUED|0|INFOSYS|Trusted issuer Infosys issued, hashed, signed, mined, and QR payload generated.
+2026-05-24T22:18:37|BNMIT-DOC-296AF116|ISSUE_CERTIFICATE|ISSUED|0|BNMIT|Trusted issuer BNMIT issued, hashed, signed, mined, and QR payload generated.
+2026-05-24T22:18:55|INFOSYS-2026-504D38C3|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-24T22:26:37|INFOSYS-2026-DA3CF8E8|VERIFY_CERTIFICATE|TAMPERED|100|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-24T22:27:21|INFOSYS-2026-5D195DAD|VERIFY_CERTIFICATE|TAMPERED|100|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-24T22:33:56|INFOSYS-2026-504D38C3|VERIFY_CERTIFICATE|TAMPERED|65|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-25T13:49:41|INFOSYS-2026-504D38C3|VERIFY_CERTIFICATE|TAMPERED|65|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-25T13:50:59|INFOSYS-2026-5D195DAD|ISSUE_CERTIFICATE|ISSUED|0|INFOSYS|Trusted issuer Infosys issued, hashed, signed, mined, and QR payload generated.
+2026-05-25T13:57:40|INFOSYS-2026-5D195DAD|ISSUE_CERTIFICATE|ISSUED|0|INFOSYS|Trusted issuer Infosys issued, hashed, signed, mined, and QR payload generated.
+2026-05-25T13:58:20|INFOSYS-2026-504D38C3|VERIFY_CERTIFICATE|TAMPERED|65|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-25T13:59:04|INFOSYS-2026-504D38C3|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-25T14:08:13|INFOSYS-2026-504D38C3|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-25T14:08:33|INFOSYS-2026-504D38C3|VERIFY_CERTIFICATE|TAMPERED|65|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+2026-05-25T14:14:30|INFOSYS-2026-504D38C3|ISSUE_CERTIFICATE|ISSUED|0|INFOSYS|Trusted issuer Infosys issued, hashed, signed, mined, and QR payload generated.
+2026-05-25T14:15:02|INFOSYS-2026-504D38C3|VERIFY_CERTIFICATE|AUTHENTIC|0|127.0.0.1|AUTHENTIC: blockchain, hash, signature, and fields match.
+2026-05-25T14:15:32|INFOSYS-2026-504D38C3|VERIFY_CERTIFICATE|TAMPERED|65|127.0.0.1|TAMPERED: one or more forensic verification checks failed.

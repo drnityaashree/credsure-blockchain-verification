@@ -1,0 +1,657 @@
+2026-05-20T21:21:44 | request.received | method=POST path=/api/issue_pdf
+2026-05-20T21:21:44 | upload.received | workflow=issue
+2026-05-20T21:21:44 | upload.read_started | workflow=issue bytes=1132
+2026-05-20T21:21:44 | upload.file_saved | workflow=issue filename=nptel_rahul_original.pdf path=data\uploads\issue_nptel_rahul_original.pdf
+2026-05-20T21:21:44 | extraction.started | workflow=issue path=data\uploads\issue_nptel_rahul_original.pdf
+2026-05-20T21:21:44 | extraction.completed | workflow=issue certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:21:44 | issue_pdf.validation_started | certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:21:44 | issue_pdf.blockchain_issue_started | certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:21:44 | engine.started | command=issue NPTEL NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95
+2026-05-20T21:21:47 | engine.completed | command=issue returncode=0
+2026-05-20T21:21:48 | issue_pdf.completed | certID=NPTEL-ML-2026-001 generated=storage\certificates\generated\NPTEL-ML-2026-001.pdf
+2026-05-20T21:21:48 | request.received | method=GET path=/api/certificates
+2026-05-20T21:21:48 | certificates.completed | count=4
+2026-05-20T21:21:57 | request.received | method=POST path=/api/verify_pdf
+2026-05-20T21:21:57 | upload.received | workflow=verify
+2026-05-20T21:21:57 | upload.read_started | workflow=verify bytes=58820
+2026-05-20T21:21:57 | upload.file_saved | workflow=verify filename=NPTEL-ML-2026-001.pdf path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-20T21:21:57 | extraction.started | workflow=verify path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-20T21:21:57 | extraction.completed | workflow=verify certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:21:57 | verify_pdf.validation_started | certID=NPTEL-ML-2026-001
+2026-05-20T21:21:57 | verify_pdf.blockchain_lookup_started | certID=NPTEL-ML-2026-001
+2026-05-20T21:21:57 | engine.started | command=verify NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95 CREDSURE|CERT_ID=NPTEL-ML-2026-001|HASH=262ec8580f64dbfc3c8772ace219b5ad91d398d175165447e9b953b733878329|SIGNATURE=6562abb311dbcef5cde4068c4e2c8e0a34d7fa3a61651eb75763b8fb7d8e8541
+2026-05-20T21:22:01 | engine.completed | command=verify returncode=0
+2026-05-20T21:22:01 | verify_pdf.completed | certID=NPTEL-ML-2026-001 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-20T21:22:29 | request.received | method=POST path=/api/verify_pdf
+2026-05-20T21:22:29 | upload.received | workflow=verify
+2026-05-20T21:22:29 | upload.read_started | workflow=verify bytes=58831
+2026-05-20T21:22:29 | upload.file_saved | workflow=verify filename=nptel_generated_tampered_aman.pdf path=data\uploads\verify_nptel_generated_tampered_aman.pdf
+2026-05-20T21:22:29 | extraction.started | workflow=verify path=data\uploads\verify_nptel_generated_tampered_aman.pdf
+2026-05-20T21:22:30 | extraction.completed | workflow=verify certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:22:30 | verify_pdf.validation_started | certID=NPTEL-ML-2026-001
+2026-05-20T21:22:30 | verify_pdf.blockchain_lookup_started | certID=NPTEL-ML-2026-001
+2026-05-20T21:22:30 | engine.started | command=verify NPTEL-ML-2026-001 Aman Verma NPTEL Machine Learning OnlineCourse 2026-05-20 95 CREDSURE|CERT_ID=NPTEL-ML-2026-001|HASH=262ec8580f64dbfc3c8772ace219b5ad91d398d175165447e9b953b733878329|SIGNATURE=6562abb311dbcef5cde4068c4e2c8e0a34d7fa3a61651eb75763b8fb7d8e8541
+2026-05-20T21:22:31 | engine.completed | command=verify returncode=0
+2026-05-20T21:22:31 | verify_pdf.completed | certID=NPTEL-ML-2026-001 decision=TAMPERED: one or more forensic verification checks failed. authentic=False riskScore=65.0
+2026-05-20T21:22:58 | request.received | method=POST path=/api/issue_pdf
+2026-05-20T21:22:58 | upload.received | workflow=issue
+2026-05-20T21:22:58 | issue_pdf.failed | stage=upload_or_extract error=Expected multipart/form-data
+2026-05-20T21:34:10 | request.received | method=POST path=/api/issue_pdf
+2026-05-20T21:34:10 | upload.received | workflow=issue
+2026-05-20T21:34:10 | issue_pdf.failed | stage=upload_or_extract error=Expected multipart/form-data
+2026-05-20T21:34:10 | request.received | method=GET path=/api/certificates
+2026-05-20T21:34:10 | certificates.completed | count=4
+2026-05-20T21:34:10 | request.received | method=POST path=/api/verify_pdf
+2026-05-20T21:34:10 | upload.received | workflow=verify
+2026-05-20T21:34:10 | upload.read_started | workflow=verify bytes=58820
+2026-05-20T21:34:10 | upload.file_saved | workflow=verify filename=NPTEL-ML-2026-001.pdf path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-20T21:34:10 | extraction.started | workflow=verify path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-20T21:34:10 | extraction.completed | workflow=verify certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:34:10 | verify_pdf.validation_started | certID=NPTEL-ML-2026-001
+2026-05-20T21:34:10 | verify_pdf.blockchain_lookup_started | certID=NPTEL-ML-2026-001
+2026-05-20T21:34:10 | engine.started | command=verify NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95 CREDSURE|CERT_ID=NPTEL-ML-2026-001|HASH=262ec8580f64dbfc3c8772ace219b5ad91d398d175165447e9b953b733878329|SIGNATURE=6562abb311dbcef5cde4068c4e2c8e0a34d7fa3a61651eb75763b8fb7d8e8541
+2026-05-20T21:34:12 | engine.completed | command=verify returncode=0
+2026-05-20T21:34:12 | verify_pdf.completed | certID=NPTEL-ML-2026-001 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-20T21:34:27 | request.received | method=POST path=/api/issue_pdf
+2026-05-20T21:34:27 | upload.received | workflow=issue
+2026-05-20T21:34:27 | upload.read_started | workflow=issue bytes=1132
+2026-05-20T21:34:27 | upload.file_saved | workflow=issue filename=nptel_rahul_original.pdf path=data\uploads\issue_nptel_rahul_original.pdf
+2026-05-20T21:34:28 | extraction.started | workflow=issue path=data\uploads\issue_nptel_rahul_original.pdf
+2026-05-20T21:34:28 | extraction.completed | workflow=issue certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:34:28 | issue_pdf.validation_started | certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:34:28 | issue_pdf.blockchain_issue_started | certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:34:28 | engine.started | command=issue NPTEL NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95
+2026-05-20T21:34:30 | engine.completed | command=issue returncode=0
+2026-05-20T21:34:32 | issue_pdf.completed | certID=NPTEL-ML-2026-001 generated=storage\certificates\generated\NPTEL-ML-2026-001.pdf
+2026-05-20T21:46:53 | request.received | method=GET path=/api/issue_pdf
+2026-05-20T21:47:38 | request.received | method=POST path=/api/issue_pdf
+2026-05-20T21:47:38 | upload.received | workflow=issue
+2026-05-20T21:47:38 | upload.read_started | workflow=issue bytes=226198
+2026-05-20T21:47:38 | upload.file_saved | workflow=issue filename=C___IPL_Certificate.pdf path=data\uploads\issue_C___IPL_Certificate.pdf
+2026-05-20T21:47:38 | extraction.started | workflow=issue path=data\uploads\issue_C___IPL_Certificate.pdf
+2026-05-20T21:47:38 | extraction.completed | workflow=issue certID=Unknown issuerID=Unknown
+2026-05-20T21:47:38 | issue_pdf.validation_started | certID=Unknown issuerID=Unknown
+2026-05-20T21:47:38 | issue_pdf.failed | stage=validation missing=certID,universityName,issuerID,degreeType
+2026-05-20T21:48:58 | request.received | method=POST path=/api/issue_pdf
+2026-05-20T21:48:58 | upload.received | workflow=issue
+2026-05-20T21:48:58 | upload.read_started | workflow=issue bytes=866066
+2026-05-20T21:48:58 | upload.file_saved | workflow=issue filename=Tatva_Hackathon_2026.pdf path=data\uploads\issue_Tatva_Hackathon_2026.pdf
+2026-05-20T21:48:58 | extraction.started | workflow=issue path=data\uploads\issue_Tatva_Hackathon_2026.pdf
+2026-05-20T21:48:58 | extraction.completed | workflow=issue certID=Unknown issuerID=Unknown
+2026-05-20T21:48:58 | issue_pdf.validation_started | certID=Unknown issuerID=Unknown
+2026-05-20T21:48:58 | issue_pdf.failed | stage=validation missing=certID,studentName,universityName,issuerID,degreeType,issueDate
+2026-05-20T21:49:08 | request.received | method=GET path=/api/certificates
+2026-05-20T21:49:08 | certificates.completed | count=4
+2026-05-20T21:54:44 | request.received | method=POST path=/api/issue_pdf
+2026-05-20T21:54:44 | upload.received | workflow=issue
+2026-05-20T21:54:44 | upload.read_started | workflow=issue bytes=1113
+2026-05-20T21:54:44 | upload.file_saved | workflow=issue filename=NPTEL-ML-2026-001.pdf path=data\uploads\issue_NPTEL-ML-2026-001.pdf
+2026-05-20T21:54:44 | extraction.started | workflow=issue path=data\uploads\issue_NPTEL-ML-2026-001.pdf
+2026-05-20T21:54:44 | extraction.completed | workflow=issue certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:54:44 | issue_pdf.validation_started | certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:54:44 | issue_pdf.blockchain_issue_started | certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:54:44 | engine.started | command=issue NPTEL NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95
+2026-05-20T21:54:45 | engine.completed | command=issue returncode=0
+2026-05-20T21:54:45 | issue_pdf.completed | certID=NPTEL-ML-2026-001 generated=storage\certificates\generated\NPTEL-ML-2026-001.pdf
+2026-05-20T21:55:08 | request.received | method=POST path=/api/verify_pdf
+2026-05-20T21:55:08 | upload.received | workflow=verify
+2026-05-20T21:55:08 | upload.read_started | workflow=verify bytes=1113
+2026-05-20T21:55:08 | upload.file_saved | workflow=verify filename=NPTEL-ML-2026-001.pdf path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-20T21:55:08 | extraction.started | workflow=verify path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-20T21:55:08 | extraction.completed | workflow=verify certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:55:08 | verify_pdf.validation_started | certID=NPTEL-ML-2026-001
+2026-05-20T21:55:08 | verify_pdf.blockchain_lookup_started | certID=NPTEL-ML-2026-001
+2026-05-20T21:55:08 | engine.started | command=verify NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95 CREDSURE|CERT_ID=NPTEL-ML-2026-001|HASH=demo|SIGNATURE=demo
+2026-05-20T21:55:09 | engine.completed | command=verify returncode=0
+2026-05-20T21:55:09 | verify_pdf.completed | certID=NPTEL-ML-2026-001 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-20T21:55:35 | request.received | method=POST path=/api/verify_pdf
+2026-05-20T21:55:35 | upload.received | workflow=verify
+2026-05-20T21:55:35 | upload.read_started | workflow=verify bytes=58811
+2026-05-20T21:55:35 | upload.file_saved | workflow=verify filename=NPTEL-ML-2026-001_signed.pdf path=data\uploads\verify_NPTEL-ML-2026-001_signed.pdf
+2026-05-20T21:55:35 | extraction.started | workflow=verify path=data\uploads\verify_NPTEL-ML-2026-001_signed.pdf
+2026-05-20T21:55:35 | extraction.completed | workflow=verify certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:55:35 | verify_pdf.validation_started | certID=NPTEL-ML-2026-001
+2026-05-20T21:55:35 | verify_pdf.blockchain_lookup_started | certID=NPTEL-ML-2026-001
+2026-05-20T21:55:35 | engine.started | command=verify NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95 CREDSURE|CERT_ID=NPTEL-ML-2026-001|HASH=262ec8580f64dbfc3c8772ace219b5ad91d398d175165447e9b953b733878329|SIGNATURE=6562abb311dbcef5cde4068c4e2c8e0a34d7fa3a61651eb75763b8fb7d8e8541
+2026-05-20T21:55:36 | engine.completed | command=verify returncode=0
+2026-05-20T21:55:36 | verify_pdf.completed | certID=NPTEL-ML-2026-001 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-20T21:55:56 | request.received | method=POST path=/api/verify_pdf
+2026-05-20T21:55:56 | upload.received | workflow=verify
+2026-05-20T21:55:56 | upload.read_started | workflow=verify bytes=58804
+2026-05-20T21:55:56 | upload.file_saved | workflow=verify filename=NPTEL-ML-2026-001.pdf path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-20T21:55:56 | extraction.started | workflow=verify path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-20T21:55:56 | extraction.completed | workflow=verify certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T21:55:56 | verify_pdf.validation_started | certID=NPTEL-ML-2026-001
+2026-05-20T21:55:56 | verify_pdf.blockchain_lookup_started | certID=NPTEL-ML-2026-001
+2026-05-20T21:55:56 | engine.started | command=verify NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95 CREDSURE|CERT_ID=NPTEL-ML-2026-001|HASH=262ec8580f64dbfc3c8772ace219b5ad91d398d175165447e9b953b733878329|SIGNATURE=6562abb311dbcef5cde4068c4e2c8e0a34d7fa3a61651eb75763b8fb7d8e8541
+2026-05-20T21:55:57 | engine.completed | command=verify returncode=0
+2026-05-20T21:55:57 | verify_pdf.completed | certID=NPTEL-ML-2026-001 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-20T23:20:53 | request.received | method=POST path=/api/issue_pdf
+2026-05-20T23:20:53 | upload.received | workflow=issue
+2026-05-20T23:20:53 | upload.read_started | workflow=issue bytes=1098
+2026-05-20T23:20:53 | upload.file_saved | workflow=issue filename=PDF-2026-ANANYA.pdf path=data\uploads\issue_PDF-2026-ANANYA.pdf
+2026-05-20T23:20:53 | extraction.started | workflow=issue path=data\uploads\issue_PDF-2026-ANANYA.pdf
+2026-05-20T23:20:53 | extraction.completed | workflow=issue certID=PDF-2026-ANANYA issuerID=BNMIT
+2026-05-20T23:20:53 | issue_pdf.validation_started | certID=PDF-2026-ANANYA issuerID=BNMIT
+2026-05-20T23:20:53 | issue_pdf.blockchain_issue_started | certID=PDF-2026-ANANYA issuerID=BNMIT
+2026-05-20T23:20:53 | engine.started | command=issue BNMIT PDF-2026-ANANYA Ananya Sharma BNMIT B.E. Computer Science 2026-05-14 9.80
+2026-05-20T23:20:55 | engine.completed | command=issue returncode=0
+2026-05-20T23:20:56 | issue_pdf.completed | certID=PDF-2026-ANANYA generated=storage\certificates\generated\PDF-2026-ANANYA.pdf
+2026-05-20T23:21:12 | request.received | method=POST path=/api/verify_pdf
+2026-05-20T23:21:12 | upload.received | workflow=verify
+2026-05-20T23:21:12 | upload.read_started | workflow=verify bytes=1098
+2026-05-20T23:21:12 | upload.file_saved | workflow=verify filename=PDF-2026-ANANYA.pdf path=data\uploads\verify_PDF-2026-ANANYA.pdf
+2026-05-20T23:21:12 | extraction.started | workflow=verify path=data\uploads\verify_PDF-2026-ANANYA.pdf
+2026-05-20T23:21:12 | extraction.completed | workflow=verify certID=PDF-2026-ANANYA issuerID=BNMIT
+2026-05-20T23:21:12 | verify_pdf.validation_started | certID=PDF-2026-ANANYA
+2026-05-20T23:21:12 | verify_pdf.blockchain_lookup_started | certID=PDF-2026-ANANYA
+2026-05-20T23:21:12 | engine.started | command=verify PDF-2026-ANANYA Ananya Sharma BNMIT B.E. Computer Science 2026-05-14 9.80 CREDSURE|CERT_ID=PDF-2026-ANANYA|HASH=demo|SIGNATURE=demo
+2026-05-20T23:21:13 | engine.completed | command=verify returncode=0
+2026-05-20T23:21:13 | verify_pdf.completed | certID=PDF-2026-ANANYA decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-20T23:23:29 | request.received | method=POST path=/api/issue_pdf
+2026-05-20T23:23:29 | upload.received | workflow=issue
+2026-05-20T23:23:29 | upload.read_started | workflow=issue bytes=1114
+2026-05-20T23:23:29 | upload.file_saved | workflow=issue filename=ananya_original.pdf path=data\uploads\issue_ananya_original.pdf
+2026-05-20T23:23:29 | extraction.started | workflow=issue path=data\uploads\issue_ananya_original.pdf
+2026-05-20T23:23:29 | extraction.completed | workflow=issue certID=PDF-2026-ANANYA issuerID=BNMIT
+2026-05-20T23:23:29 | issue_pdf.validation_started | certID=PDF-2026-ANANYA issuerID=BNMIT
+2026-05-20T23:23:29 | issue_pdf.blockchain_issue_started | certID=PDF-2026-ANANYA issuerID=BNMIT
+2026-05-20T23:23:29 | engine.started | command=issue BNMIT PDF-2026-ANANYA Ananya Sharma BNMIT B.E. Computer Science 2026-05-14 9.80
+2026-05-20T23:23:30 | engine.completed | command=issue returncode=0
+2026-05-20T23:23:30 | issue_pdf.completed | certID=PDF-2026-ANANYA generated=storage\certificates\generated\PDF-2026-ANANYA.pdf
+2026-05-20T23:23:54 | request.received | method=POST path=/api/issue_pdf
+2026-05-20T23:23:54 | upload.received | workflow=issue
+2026-05-20T23:23:54 | upload.read_started | workflow=issue bytes=1132
+2026-05-20T23:23:54 | upload.file_saved | workflow=issue filename=nptel_rahul_original.pdf path=data\uploads\issue_nptel_rahul_original.pdf
+2026-05-20T23:23:54 | extraction.started | workflow=issue path=data\uploads\issue_nptel_rahul_original.pdf
+2026-05-20T23:23:54 | extraction.completed | workflow=issue certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T23:23:54 | issue_pdf.validation_started | certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T23:23:54 | issue_pdf.blockchain_issue_started | certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T23:23:54 | engine.started | command=issue NPTEL NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95
+2026-05-20T23:23:55 | engine.completed | command=issue returncode=0
+2026-05-20T23:23:56 | issue_pdf.completed | certID=NPTEL-ML-2026-001 generated=storage\certificates\generated\NPTEL-ML-2026-001.pdf
+2026-05-20T23:25:30 | request.received | method=POST path=/api/issue_pdf
+2026-05-20T23:25:30 | upload.received | workflow=issue
+2026-05-20T23:25:30 | upload.read_started | workflow=issue bytes=1114
+2026-05-20T23:25:30 | upload.file_saved | workflow=issue filename=ananya_original.pdf path=data\uploads\issue_ananya_original.pdf
+2026-05-20T23:25:30 | extraction.started | workflow=issue path=data\uploads\issue_ananya_original.pdf
+2026-05-20T23:25:30 | extraction.completed | workflow=issue certID=PDF-2026-ANANYA issuerID=BNMIT
+2026-05-20T23:25:30 | issue_pdf.validation_started | certID=PDF-2026-ANANYA issuerID=BNMIT
+2026-05-20T23:25:30 | issue_pdf.blockchain_issue_started | certID=PDF-2026-ANANYA issuerID=BNMIT
+2026-05-20T23:25:30 | engine.started | command=issue BNMIT PDF-2026-ANANYA Ananya Sharma BNMIT B.E. Computer Science 2026-05-14 9.80
+2026-05-20T23:25:32 | engine.completed | command=issue returncode=0
+2026-05-20T23:25:32 | issue_pdf.completed | certID=PDF-2026-ANANYA generated=storage\certificates\generated\PDF-2026-ANANYA.pdf
+2026-05-20T23:25:32 | request.received | method=POST path=/api/issue_pdf
+2026-05-20T23:25:32 | upload.received | workflow=issue
+2026-05-20T23:25:32 | upload.read_started | workflow=issue bytes=1132
+2026-05-20T23:25:33 | upload.file_saved | workflow=issue filename=nptel_rahul_original.pdf path=data\uploads\issue_nptel_rahul_original.pdf
+2026-05-20T23:25:33 | extraction.started | workflow=issue path=data\uploads\issue_nptel_rahul_original.pdf
+2026-05-20T23:25:33 | extraction.completed | workflow=issue certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T23:25:33 | issue_pdf.validation_started | certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T23:25:33 | issue_pdf.blockchain_issue_started | certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T23:25:33 | engine.started | command=issue NPTEL NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95
+2026-05-20T23:25:34 | engine.completed | command=issue returncode=0
+2026-05-20T23:25:35 | issue_pdf.completed | certID=NPTEL-ML-2026-001 generated=storage\certificates\generated\NPTEL-ML-2026-001.pdf
+2026-05-20T23:26:18 | request.received | method=POST path=/api/verify_pdf
+2026-05-20T23:26:18 | upload.received | workflow=verify
+2026-05-20T23:26:18 | upload.read_started | workflow=verify bytes=63672
+2026-05-20T23:26:18 | upload.file_saved | workflow=verify filename=NPTEL-ML-2026-001.pdf path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-20T23:26:18 | extraction.started | workflow=verify path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-20T23:26:18 | extraction.completed | workflow=verify certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T23:26:18 | verify_pdf.validation_started | certID=NPTEL-ML-2026-001
+2026-05-20T23:26:18 | verify_pdf.blockchain_lookup_started | certID=NPTEL-ML-2026-001
+2026-05-20T23:26:18 | engine.started | command=verify NPTEL-ML-2026-001 Rahul Sharma NPTELCredSure Machine Learning OnlineCourse 2026-05-20 95 CREDSURE|CERT_ID=NPTEL-ML-2026-001|HASH=262ec8580f64dbfc3c8772ace219b5ad91d398d175165447e9b953b733878329|SIGNATURE=6562abb311dbcef5cde4068c4e2c8e0a34d7fa3a61651eb75763b8fb7d8e8541
+2026-05-20T23:26:19 | engine.completed | command=verify returncode=0
+2026-05-20T23:26:19 | verify_pdf.completed | certID=NPTEL-ML-2026-001 decision=TAMPERED: one or more forensic verification checks failed. authentic=False riskScore=60.0
+2026-05-20T23:26:19 | request.received | method=POST path=/api/verify_pdf
+2026-05-20T23:26:19 | upload.received | workflow=verify
+2026-05-20T23:26:19 | upload.read_started | workflow=verify bytes=58709
+2026-05-20T23:26:19 | upload.file_saved | workflow=verify filename=PDF-2026-ANANYA.pdf path=data\uploads\verify_PDF-2026-ANANYA.pdf
+2026-05-20T23:26:19 | extraction.started | workflow=verify path=data\uploads\verify_PDF-2026-ANANYA.pdf
+2026-05-20T23:26:19 | extraction.completed | workflow=verify certID=PDF-2026-ANANYA issuerID=BNMIT
+2026-05-20T23:26:19 | verify_pdf.validation_started | certID=PDF-2026-ANANYA
+2026-05-20T23:26:19 | verify_pdf.blockchain_lookup_started | certID=PDF-2026-ANANYA
+2026-05-20T23:26:19 | engine.started | command=verify PDF-2026-ANANYA Ananya Sharma BNMITCredSure B.E. Computer Science 2026-05-14 9.80 CREDSURE|CERT_ID=PDF-2026-ANANYA|HASH=059855ef170a060e1d40e345b87828b3625106addcbee636ad028f8215099125|SIGNATURE=caf1fb65242963d88f1fee3d928b4bdd6274229ae9fa59b8be77906adaed6db1
+2026-05-20T23:26:22 | engine.completed | command=verify returncode=0
+2026-05-20T23:26:22 | verify_pdf.completed | certID=PDF-2026-ANANYA decision=TAMPERED: one or more forensic verification checks failed. authentic=False riskScore=60.0
+2026-05-20T23:27:14 | request.received | method=POST path=/api/verify_pdf
+2026-05-20T23:27:14 | upload.received | workflow=verify
+2026-05-20T23:27:14 | upload.read_started | workflow=verify bytes=58709
+2026-05-20T23:27:14 | upload.file_saved | workflow=verify filename=PDF-2026-ANANYA.pdf path=data\uploads\verify_PDF-2026-ANANYA.pdf
+2026-05-20T23:27:14 | extraction.started | workflow=verify path=data\uploads\verify_PDF-2026-ANANYA.pdf
+2026-05-20T23:27:14 | extraction.completed | workflow=verify certID=PDF-2026-ANANYA issuerID=BNMIT
+2026-05-20T23:27:14 | verify_pdf.validation_started | certID=PDF-2026-ANANYA
+2026-05-20T23:27:14 | verify_pdf.blockchain_lookup_started | certID=PDF-2026-ANANYA
+2026-05-20T23:27:14 | engine.started | command=verify PDF-2026-ANANYA Ananya Sharma BNMIT B.E. Computer Science 2026-05-14 9.80 CREDSURE|CERT_ID=PDF-2026-ANANYA|HASH=059855ef170a060e1d40e345b87828b3625106addcbee636ad028f8215099125|SIGNATURE=caf1fb65242963d88f1fee3d928b4bdd6274229ae9fa59b8be77906adaed6db1
+2026-05-20T23:27:16 | engine.completed | command=verify returncode=0
+2026-05-20T23:27:16 | verify_pdf.completed | certID=PDF-2026-ANANYA decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-20T23:27:16 | request.received | method=POST path=/api/verify_pdf
+2026-05-20T23:27:16 | upload.received | workflow=verify
+2026-05-20T23:27:16 | upload.read_started | workflow=verify bytes=63672
+2026-05-20T23:27:16 | upload.file_saved | workflow=verify filename=NPTEL-ML-2026-001.pdf path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-20T23:27:16 | extraction.started | workflow=verify path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-20T23:27:16 | extraction.completed | workflow=verify certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-20T23:27:16 | verify_pdf.validation_started | certID=NPTEL-ML-2026-001
+2026-05-20T23:27:16 | verify_pdf.blockchain_lookup_started | certID=NPTEL-ML-2026-001
+2026-05-20T23:27:16 | engine.started | command=verify NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95 CREDSURE|CERT_ID=NPTEL-ML-2026-001|HASH=262ec8580f64dbfc3c8772ace219b5ad91d398d175165447e9b953b733878329|SIGNATURE=6562abb311dbcef5cde4068c4e2c8e0a34d7fa3a61651eb75763b8fb7d8e8541
+2026-05-20T23:27:17 | engine.completed | command=verify returncode=0
+2026-05-20T23:27:17 | verify_pdf.completed | certID=NPTEL-ML-2026-001 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-21T09:39:33 | request.received | method=POST path=/api/issue_pdf
+2026-05-21T09:39:33 | upload.received | workflow=issue
+2026-05-21T09:39:33 | upload.read_started | workflow=issue bytes=1113
+2026-05-21T09:39:33 | upload.file_saved | workflow=issue filename=NPTEL-ML-2026-001.pdf path=data\uploads\issue_NPTEL-ML-2026-001.pdf
+2026-05-21T09:39:33 | extraction.started | workflow=issue path=data\uploads\issue_NPTEL-ML-2026-001.pdf
+2026-05-21T09:39:33 | extraction.completed | workflow=issue certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-21T09:39:33 | issue_pdf.validation_started | certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-21T09:39:33 | issue_pdf.blockchain_issue_started | certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-21T09:39:33 | engine.started | command=issue NPTEL NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95
+2026-05-21T09:39:41 | engine.completed | command=issue returncode=0
+2026-05-21T09:39:42 | issue_pdf.completed | certID=NPTEL-ML-2026-001 generated=storage\certificates\generated\NPTEL-ML-2026-001.pdf
+2026-05-21T09:41:01 | request.received | method=POST path=/api/verify_pdf
+2026-05-21T09:41:01 | upload.received | workflow=verify
+2026-05-21T09:41:01 | upload.read_started | workflow=verify bytes=63656
+2026-05-21T09:41:01 | upload.file_saved | workflow=verify filename=NPTEL-ML-2026-001.pdf path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-21T09:41:01 | extraction.started | workflow=verify path=data\uploads\verify_NPTEL-ML-2026-001.pdf
+2026-05-21T09:41:01 | extraction.completed | workflow=verify certID=NPTEL-ML-2026-001 issuerID=NPTEL
+2026-05-21T09:41:01 | verify_pdf.validation_started | certID=NPTEL-ML-2026-001
+2026-05-21T09:41:01 | verify_pdf.blockchain_lookup_started | certID=NPTEL-ML-2026-001
+2026-05-21T09:41:01 | engine.started | command=verify NPTEL-ML-2026-001 Rahul Sharma NPTEL Machine Learning OnlineCourse 2026-05-20 95 CREDSURE|CERT_ID=NPTEL-ML-2026-001|HASH=262ec8580f64dbfc3c8772ace219b5ad91d398d175165447e9b953b733878329|SIGNATURE=6562abb311dbcef5cde4068c4e2c8e0a34d7fa3a61651eb75763b8fb7d8e8541
+2026-05-21T09:41:04 | engine.completed | command=verify returncode=0
+2026-05-21T09:41:04 | verify_pdf.completed | certID=NPTEL-ML-2026-001 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-21T10:25:19 | request.received | method=GET path=/api/certificates
+2026-05-21T10:25:19 | certificates.completed | count=5
+2026-05-21T21:29:08 | request.received | method=GET path=/api/analytics
+2026-05-21T21:29:08 | request.received | method=GET path=/api/activity
+2026-05-21T21:29:08 | request.received | method=GET path=/api/certificates
+2026-05-21T21:29:08 | certificates.completed | count=5
+2026-05-21T21:31:18 | request.received | method=GET path=/api/analytics
+2026-05-21T21:31:18 | request.received | method=GET path=/api/certificates
+2026-05-21T21:31:18 | certificates.completed | count=5
+2026-05-21T21:31:18 | request.received | method=GET path=/api/activity
+2026-05-21T21:31:21 | request.received | method=GET path=/api/analytics
+2026-05-21T21:31:21 | request.received | method=GET path=/api/certificates
+2026-05-21T21:31:21 | certificates.completed | count=5
+2026-05-21T21:31:21 | request.received | method=GET path=/api/activity
+2026-05-21T21:31:23 | request.received | method=GET path=/api/analytics
+2026-05-21T21:31:23 | request.received | method=GET path=/api/certificates
+2026-05-21T21:31:23 | certificates.completed | count=5
+2026-05-21T21:31:23 | request.received | method=GET path=/api/activity
+2026-05-21T21:31:24 | request.received | method=GET path=/api/analytics
+2026-05-21T21:31:24 | request.received | method=GET path=/api/certificates
+2026-05-21T21:31:24 | certificates.completed | count=5
+2026-05-21T21:31:24 | request.received | method=GET path=/api/activity
+2026-05-21T21:31:24 | request.received | method=GET path=/api/analytics
+2026-05-21T21:31:24 | request.received | method=GET path=/api/certificates
+2026-05-21T21:31:24 | certificates.completed | count=5
+2026-05-21T21:31:24 | request.received | method=GET path=/api/activity
+2026-05-21T21:31:25 | request.received | method=GET path=/api/analytics
+2026-05-21T21:31:25 | request.received | method=GET path=/api/certificates
+2026-05-21T21:31:25 | certificates.completed | count=5
+2026-05-21T21:31:25 | request.received | method=GET path=/api/activity
+2026-05-22T12:07:53 | request.received | method=GET path=/api/analytics
+2026-05-22T12:07:53 | request.received | method=GET path=/api/certificates
+2026-05-22T12:07:53 | certificates.completed | count=5
+2026-05-22T12:07:53 | request.received | method=GET path=/api/activity
+2026-05-23T19:55:02 | request.received | method=GET path=/api/analytics
+2026-05-23T19:55:09 | request.received | method=POST path=/api/issue_pdf
+2026-05-23T19:55:09 | upload.received | workflow=issue
+2026-05-23T19:55:09 | upload.read_started | workflow=issue bytes=28221
+2026-05-23T19:55:09 | upload.file_saved | workflow=issue filename=test_original_base.pdf path=data\uploads\issue_test_original_base.pdf
+2026-05-23T19:55:09 | extraction.started | workflow=issue path=data\uploads\issue_test_original_base.pdf
+2026-05-23T19:55:09 | extraction.completed | workflow=issue certID=BNMIT-2026-CSE-001 issuerID=BNMIT
+2026-05-23T19:55:09 | issue_pdf.validation_started | certID=BNMIT-2026-CSE-001 issuerID=BNMIT
+2026-05-23T19:55:09 | issue_pdf.blockchain_issue_started | certID=BNMIT-2026-CSE-001 issuerID=BNMIT
+2026-05-23T19:55:09 | engine.started | command=issue BNMIT BNMIT-2026-CSE-001 Nityashree BNMIT BE CSE Computer Science 2026-05-20 9.80
+2026-05-23T19:55:17 | engine.completed | command=issue returncode=0
+2026-05-23T19:55:18 | issue_pdf.completed | certID=BNMIT-2026-CSE-001 generated=storage\certificates\generated\BNMIT-2026-CSE-001.pdf
+2026-05-23T19:55:20 | request.received | method=POST path=/api/verify_pdf
+2026-05-23T19:55:20 | upload.received | workflow=verify
+2026-05-23T19:55:20 | upload.read_started | workflow=verify bytes=28221
+2026-05-23T19:55:20 | upload.file_saved | workflow=verify filename=BNMIT-2026-CSE-001.pdf path=data\uploads\verify_BNMIT-2026-CSE-001.pdf
+2026-05-23T19:55:20 | extraction.started | workflow=verify path=data\uploads\verify_BNMIT-2026-CSE-001.pdf
+2026-05-23T19:55:20 | extraction.completed | workflow=verify certID=BNMIT-2026-CSE-001 issuerID=BNMIT
+2026-05-23T19:55:20 | verify_pdf.validation_started | certID=BNMIT-2026-CSE-001
+2026-05-23T19:55:20 | verify_pdf.blockchain_lookup_started | certID=BNMIT-2026-CSE-001
+2026-05-23T19:55:20 | engine.started | command=verify BNMIT-2026-CSE-001 Nityashree BNMIT BE CSE Computer Science 2026-05-20 9.80 CERT_ID=BNMIT-2026-CSE-001|HASH=dummy
+2026-05-23T19:55:29 | engine.completed | command=verify returncode=0
+2026-05-23T19:55:29 | verify_pdf.completed | certID=BNMIT-2026-CSE-001 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-23T19:55:31 | request.received | method=POST path=/api/verify_fields
+2026-05-23T19:55:31 | engine.started | command=verify BNMIT-2026-CSE-001 Nitya Shree BNMIT BE CSE Computer Science 2026-05-20 9.99 CREDSURE|CERT_ID=BNMIT-2026-CSE-001|HASH=d297f949c54bbd8bec2dc53b8ac7b9635eff4818c633e69906d5b6093882df7e|SIGNATURE=a998cac9c3e357f8cd43a5acbaf7d19718c9c350defdcdff01645229f0d2620a
+2026-05-23T19:55:45 | engine.completed | command=verify returncode=0
+2026-05-23T19:55:47 | request.received | method=POST path=/api/issue
+2026-05-23T19:55:47 | engine.started | command=issue INFOSYS INFOSYS-2026-CSE-101 Rahul Kumar Infosys Springboard Professional Certification Advanced Machine Learning 2026-05-23 9.50
+2026-05-23T19:55:54 | engine.completed | command=issue returncode=0
+2026-05-23T19:55:56 | request.received | method=POST path=/api/verify_pdf
+2026-05-23T19:55:56 | upload.received | workflow=verify
+2026-05-23T19:55:56 | upload.read_started | workflow=verify bytes=63740
+2026-05-23T19:55:56 | upload.file_saved | workflow=verify filename=INFOSYS-2026-CSE-101.pdf path=data\uploads\verify_INFOSYS-2026-CSE-101.pdf
+2026-05-23T19:55:56 | extraction.started | workflow=verify path=data\uploads\verify_INFOSYS-2026-CSE-101.pdf
+2026-05-23T19:55:56 | extraction.completed | workflow=verify certID=INFOSYS-2026-CSE-101 issuerID=INFOSYS
+2026-05-23T19:55:56 | verify_pdf.validation_started | certID=INFOSYS-2026-CSE-101
+2026-05-23T19:55:56 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-CSE-101
+2026-05-23T19:55:56 | engine.started | command=verify INFOSYS-2026-CSE-101 Rahul Kumar Infosys Springboard Professional Certification Advanced Machine Learning 2026-05-23 9.50 CREDSURE|CERT_ID=INFOSYS-2026-CSE-101|HASH=64e1e1d91ab7532bb969421332c994f18dbaf6ea4bdbd6c0bda54ec7c9932b55|SIGNATURE=04b7961ae755ad80ba647f26c3241db68d6e2fe80bcf5a5a35012f363761c488
+2026-05-23T19:56:00 | engine.completed | command=verify returncode=0
+2026-05-23T19:56:00 | verify_pdf.completed | certID=INFOSYS-2026-CSE-101 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-24T21:41:39 | request.received | method=POST path=/api/issue_pdf
+2026-05-24T21:41:39 | upload.received | workflow=issue
+2026-05-24T21:41:39 | upload.read_started | workflow=issue bytes=226198
+2026-05-24T21:41:39 | upload.file_saved | workflow=issue filename=C___IPL_Certificate.pdf path=data\uploads\issue_C___IPL_Certificate.pdf
+2026-05-24T21:41:39 | extraction.started | workflow=issue path=data\uploads\issue_C___IPL_Certificate.pdf
+2026-05-24T21:41:39 | extraction.completed | workflow=issue certID=Unknown issuerID=Unknown
+2026-05-24T21:41:39 | issue_pdf.validation_started | certID=Unknown issuerID=Unknown
+2026-05-24T21:41:39 | issue_pdf.failed | stage=validation missing=certID,universityName,issuerID,degreeType
+2026-05-24T21:42:24 | request.received | method=POST path=/api/issue_pdf
+2026-05-24T21:42:24 | upload.received | workflow=issue
+2026-05-24T21:42:24 | upload.read_started | workflow=issue bytes=226198
+2026-05-24T21:42:24 | upload.file_saved | workflow=issue filename=C___IPL_Certificate.pdf path=data\uploads\issue_C___IPL_Certificate.pdf
+2026-05-24T21:42:24 | extraction.started | workflow=issue path=data\uploads\issue_C___IPL_Certificate.pdf
+2026-05-24T21:42:24 | extraction.completed | workflow=issue certID=Unknown issuerID=Unknown
+2026-05-24T21:42:24 | issue_pdf.validation_started | certID=Unknown issuerID=Unknown
+2026-05-24T21:42:24 | issue_pdf.failed | stage=validation missing=certID,universityName,issuerID,degreeType
+2026-05-24T21:42:48 | request.received | method=POST path=/api/verify_pdf
+2026-05-24T21:42:48 | upload.received | workflow=verify
+2026-05-24T21:42:48 | upload.read_started | workflow=verify bytes=226198
+2026-05-24T21:42:48 | upload.file_saved | workflow=verify filename=C___IPL_Certificate.pdf path=data\uploads\verify_C___IPL_Certificate.pdf
+2026-05-24T21:42:48 | extraction.started | workflow=verify path=data\uploads\verify_C___IPL_Certificate.pdf
+2026-05-24T21:42:48 | extraction.completed | workflow=verify certID=Unknown issuerID=Unknown
+2026-05-24T21:42:48 | verify_pdf.validation_started | certID=Unknown
+2026-05-24T21:42:48 | verify_pdf.failed | stage=validation missing=certID,universityName,issuerID,degreeType
+2026-05-24T21:47:57 | request.received | method=POST path=/api/analyze_resume
+2026-05-24T21:47:57 | resume_upload.received
+2026-05-24T21:47:58 | resume_analysis.completed | filename=Resume_Nityaashree_D_R_BNMIT.pdf fraudRisk=Medium trustScore=48
+2026-05-24T21:48:17 | request.received | method=GET path=/api/analytics
+2026-05-24T21:48:17 | request.received | method=GET path=/api/certificates
+2026-05-24T21:48:17 | certificates.completed | count=7
+2026-05-24T21:48:17 | request.received | method=GET path=/api/activity
+2026-05-24T21:48:32 | request.received | method=GET path=/api/analytics
+2026-05-24T21:48:32 | request.received | method=GET path=/api/certificates
+2026-05-24T21:48:32 | certificates.completed | count=7
+2026-05-24T21:48:32 | request.received | method=GET path=/api/activity
+2026-05-24T21:48:33 | request.received | method=GET path=/api/analytics
+2026-05-24T21:48:33 | request.received | method=GET path=/api/certificates
+2026-05-24T21:48:33 | certificates.completed | count=7
+2026-05-24T21:48:33 | request.received | method=GET path=/api/activity
+2026-05-24T21:48:33 | request.received | method=GET path=/api/analytics
+2026-05-24T21:48:33 | request.received | method=GET path=/api/certificates
+2026-05-24T21:48:33 | certificates.completed | count=7
+2026-05-24T21:48:33 | request.received | method=GET path=/api/activity
+2026-05-24T21:48:34 | request.received | method=GET path=/api/analytics
+2026-05-24T21:48:34 | request.received | method=GET path=/api/certificates
+2026-05-24T21:48:34 | certificates.completed | count=7
+2026-05-24T21:48:34 | request.received | method=GET path=/api/activity
+2026-05-24T21:48:34 | request.received | method=GET path=/api/analytics
+2026-05-24T21:48:34 | request.received | method=GET path=/api/certificates
+2026-05-24T21:48:34 | certificates.completed | count=7
+2026-05-24T21:48:34 | request.received | method=GET path=/api/activity
+2026-05-24T22:13:48 | request.received | method=POST path=/api/issue_pdf
+2026-05-24T22:13:48 | upload.received | workflow=issue
+2026-05-24T22:13:48 | upload.read_started | workflow=issue bytes=226220
+2026-05-24T22:13:48 | upload.file_saved | workflow=issue filename=issue_C___IPL_Certificate.pdf path=data\uploads\issue_issue_C___IPL_Certificate.pdf
+2026-05-24T22:13:48 | extraction.started | workflow=issue path=data\uploads\issue_issue_C___IPL_Certificate.pdf
+2026-05-24T22:13:48 | extraction.completed | workflow=issue certID=INFOSYS-2026-71796071 issuerID=INFOSYS
+2026-05-24T22:13:49 | issue_pdf.validation_started | certID=INFOSYS-2026-71796071 issuerID=INFOSYS
+2026-05-24T22:13:49 | issue_pdf.blockchain_issue_started | certID=INFOSYS-2026-71796071 issuerID=INFOSYS
+2026-05-24T22:13:49 | engine.started | command=issue INFOSYS INFOSYS-2026-71796071 NITYAASHREE D R Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable
+2026-05-24T22:13:51 | engine.completed | command=issue returncode=0
+2026-05-24T22:13:51 | issue_pdf.completed | certID=INFOSYS-2026-71796071 generated=storage\certificates\generated\INFOSYS-2026-71796071.pdf
+2026-05-24T22:14:17 | request.received | method=POST path=/api/issue_pdf
+2026-05-24T22:14:17 | upload.received | workflow=issue
+2026-05-24T22:14:17 | upload.read_started | workflow=issue bytes=226220
+2026-05-24T22:14:17 | upload.file_saved | workflow=issue filename=issue_C___IPL_Certificate.pdf path=data\uploads\issue_issue_C___IPL_Certificate.pdf
+2026-05-24T22:14:17 | extraction.started | workflow=issue path=data\uploads\issue_issue_C___IPL_Certificate.pdf
+2026-05-24T22:14:17 | extraction.completed | workflow=issue certID=INFOSYS-2026-71796071 issuerID=INFOSYS
+2026-05-24T22:14:17 | issue_pdf.validation_started | certID=INFOSYS-2026-71796071 issuerID=INFOSYS
+2026-05-24T22:14:17 | issue_pdf.blockchain_issue_started | certID=INFOSYS-2026-71796071 issuerID=INFOSYS
+2026-05-24T22:14:17 | engine.started | command=issue INFOSYS INFOSYS-2026-71796071 NITYAASHREE D R Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable
+2026-05-24T22:14:20 | engine.completed | command=issue returncode=0
+2026-05-24T22:14:21 | issue_pdf.completed | certID=INFOSYS-2026-71796071 generated=storage\certificates\generated\INFOSYS-2026-71796071.pdf
+2026-05-24T22:14:53 | request.received | method=POST path=/api/issue_pdf
+2026-05-24T22:14:53 | upload.received | workflow=issue
+2026-05-24T22:14:53 | upload.read_started | workflow=issue bytes=226220
+2026-05-24T22:14:53 | upload.file_saved | workflow=issue filename=issue_C___IPL_Certificate.pdf path=data\uploads\issue_issue_C___IPL_Certificate.pdf
+2026-05-24T22:14:53 | extraction.started | workflow=issue path=data\uploads\issue_issue_C___IPL_Certificate.pdf
+2026-05-24T22:14:54 | extraction.completed | workflow=issue certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-24T22:14:54 | issue_pdf.validation_started | certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-24T22:14:54 | issue_pdf.blockchain_issue_started | certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-24T22:14:54 | engine.started | command=issue INFOSYS INFOSYS-2026-504D38C3 NITYAASHREE D R Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable
+2026-05-24T22:14:56 | engine.completed | command=issue returncode=0
+2026-05-24T22:14:56 | issue_pdf.completed | certID=INFOSYS-2026-504D38C3 generated=storage\certificates\generated\INFOSYS-2026-504D38C3.pdf
+2026-05-24T22:15:16 | request.received | method=POST path=/api/verify_pdf
+2026-05-24T22:15:16 | upload.received | workflow=verify
+2026-05-24T22:15:16 | upload.read_started | workflow=verify bytes=63788
+2026-05-24T22:15:16 | upload.file_saved | workflow=verify filename=INFOSYS-2026-504D38C3.pdf path=data\uploads\verify_INFOSYS-2026-504D38C3.pdf
+2026-05-24T22:15:16 | extraction.started | workflow=verify path=data\uploads\verify_INFOSYS-2026-504D38C3.pdf
+2026-05-24T22:15:16 | extraction.completed | workflow=verify certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-24T22:15:16 | verify_pdf.validation_started | certID=INFOSYS-2026-504D38C3
+2026-05-24T22:15:16 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-504D38C3
+2026-05-24T22:15:16 | engine.started | command=verify INFOSYS-2026-504D38C3 NITYAASHREE D R Infosys Springboard C++ Programming Course General 2026 100% CREDSURE|CERT_ID=INFOSYS-2026-504D38C3|HASH=b82b3f4faefe961e6ccbaf165fef14890896d1d9a724eea51544810ff179fba4|SIGNATURE=583ecfd51b39179e327e27c8ad384e4861aba0797a68634efd5ba5e9023bc55a
+2026-05-24T22:15:21 | engine.completed | command=verify returncode=0
+2026-05-24T22:15:21 | verify_pdf.completed | certID=INFOSYS-2026-504D38C3 decision=TAMPERED: one or more forensic verification checks failed. authentic=False riskScore=80.0
+2026-05-24T22:16:45 | request.received | method=POST path=/api/verify_pdf
+2026-05-24T22:16:45 | upload.received | workflow=verify
+2026-05-24T22:16:45 | upload.read_started | workflow=verify bytes=63788
+2026-05-24T22:16:45 | upload.file_saved | workflow=verify filename=INFOSYS-2026-504D38C3.pdf path=data\uploads\verify_INFOSYS-2026-504D38C3.pdf
+2026-05-24T22:16:45 | extraction.started | workflow=verify path=data\uploads\verify_INFOSYS-2026-504D38C3.pdf
+2026-05-24T22:16:45 | extraction.completed | workflow=verify certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-24T22:16:45 | verify_pdf.validation_started | certID=INFOSYS-2026-504D38C3
+2026-05-24T22:16:45 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-504D38C3
+2026-05-24T22:16:45 | engine.started | command=verify INFOSYS-2026-504D38C3 NITYAASHREE D R Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable CREDSURE|CERT_ID=INFOSYS-2026-504D38C3|HASH=b82b3f4faefe961e6ccbaf165fef14890896d1d9a724eea51544810ff179fba4|SIGNATURE=583ecfd51b39179e327e27c8ad384e4861aba0797a68634efd5ba5e9023bc55a
+2026-05-24T22:16:49 | engine.completed | command=verify returncode=0
+2026-05-24T22:16:49 | verify_pdf.completed | certID=INFOSYS-2026-504D38C3 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-24T22:18:17 | request.received | method=POST path=/api/issue_pdf
+2026-05-24T22:18:17 | upload.received | workflow=issue
+2026-05-24T22:18:17 | upload.read_started | workflow=issue bytes=226198
+2026-05-24T22:18:17 | upload.file_saved | workflow=issue filename=C___IPL_Certificate.pdf path=data\uploads\issue_C___IPL_Certificate.pdf
+2026-05-24T22:18:17 | extraction.started | workflow=issue path=data\uploads\issue_C___IPL_Certificate.pdf
+2026-05-24T22:18:18 | extraction.completed | workflow=issue certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-24T22:18:18 | issue_pdf.validation_started | certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-24T22:18:18 | issue_pdf.blockchain_issue_started | certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-24T22:18:18 | engine.started | command=issue INFOSYS INFOSYS-2026-504D38C3 NITYAASHREE D R Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable
+2026-05-24T22:18:20 | engine.completed | command=issue returncode=0
+2026-05-24T22:18:20 | issue_pdf.completed | certID=INFOSYS-2026-504D38C3 generated=storage\certificates\generated\INFOSYS-2026-504D38C3.pdf
+2026-05-24T22:18:34 | request.received | method=POST path=/api/issue_pdf
+2026-05-24T22:18:34 | upload.received | workflow=issue
+2026-05-24T22:18:34 | upload.read_started | workflow=issue bytes=866088
+2026-05-24T22:18:34 | upload.file_saved | workflow=issue filename=CodingChallenge_Tatva_2026_Finalist_.pdf path=data\uploads\issue_CodingChallenge_Tatva_2026_Finalist_.pdf
+2026-05-24T22:18:34 | extraction.started | workflow=issue path=data\uploads\issue_CodingChallenge_Tatva_2026_Finalist_.pdf
+2026-05-24T22:18:34 | extraction.completed | workflow=issue certID=BNMIT-DOC-296AF116 issuerID=BNMIT
+2026-05-24T22:18:34 | issue_pdf.validation_started | certID=BNMIT-DOC-296AF116 issuerID=BNMIT
+2026-05-24T22:18:34 | issue_pdf.blockchain_issue_started | certID=BNMIT-DOC-296AF116 issuerID=BNMIT
+2026-05-24T22:18:34 | engine.started | command=issue BNMIT BNMIT-DOC-296AF116 Nityaashree.D.R B.N.M. Institute of Technology General Credential General Not Available Not Applicable
+2026-05-24T22:18:37 | engine.completed | command=issue returncode=0
+2026-05-24T22:18:37 | issue_pdf.completed | certID=BNMIT-DOC-296AF116 generated=storage\certificates\generated\BNMIT-DOC-296AF116.pdf
+2026-05-24T22:18:53 | request.received | method=POST path=/api/verify_pdf
+2026-05-24T22:18:53 | upload.received | workflow=verify
+2026-05-24T22:18:53 | upload.read_started | workflow=verify bytes=226198
+2026-05-24T22:18:53 | upload.file_saved | workflow=verify filename=C___IPL_Certificate.pdf path=data\uploads\verify_C___IPL_Certificate.pdf
+2026-05-24T22:18:53 | extraction.started | workflow=verify path=data\uploads\verify_C___IPL_Certificate.pdf
+2026-05-24T22:18:53 | extraction.completed | workflow=verify certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-24T22:18:53 | verify_pdf.validation_started | certID=INFOSYS-2026-504D38C3
+2026-05-24T22:18:53 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-504D38C3
+2026-05-24T22:18:53 | engine.started | command=verify INFOSYS-2026-504D38C3 NITYAASHREE D R Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable 
+2026-05-24T22:18:55 | engine.completed | command=verify returncode=0
+2026-05-24T22:18:55 | verify_pdf.completed | certID=INFOSYS-2026-504D38C3 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-24T22:26:34 | request.received | method=POST path=/api/verify_pdf
+2026-05-24T22:26:34 | upload.received | workflow=verify
+2026-05-24T22:26:34 | upload.read_started | workflow=verify bytes=48124
+2026-05-24T22:26:34 | upload.file_saved | workflow=verify filename=Tampered_Certificate.pdf path=data\uploads\verify_Tampered_Certificate.pdf
+2026-05-24T22:26:34 | extraction.started | workflow=verify path=data\uploads\verify_Tampered_Certificate.pdf
+2026-05-24T22:26:35 | extraction.completed | workflow=verify certID=INFOSYS-2026-DA3CF8E8 issuerID=INFOSYS
+2026-05-24T22:26:35 | verify_pdf.validation_started | certID=INFOSYS-2026-DA3CF8E8
+2026-05-24T22:26:35 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-DA3CF8E8
+2026-05-24T22:26:35 | engine.started | command=verify INFOSYS-2026-DA3CF8E8 KISHAN N LAD Infosys C++ Programming Course General April 14, 2026 Not Applicable 
+2026-05-24T22:26:37 | engine.completed | command=verify returncode=0
+2026-05-24T22:26:37 | verify_pdf.completed | certID=INFOSYS-2026-DA3CF8E8 decision=TAMPERED: one or more forensic verification checks failed. authentic=False riskScore=100.0
+2026-05-24T22:27:17 | request.received | method=POST path=/api/verify_pdf
+2026-05-24T22:27:17 | upload.received | workflow=verify
+2026-05-24T22:27:17 | upload.read_started | workflow=verify bytes=229480
+2026-05-24T22:27:17 | upload.file_saved | workflow=verify filename=Introduction_to_Cyber_Security.pdf path=data\uploads\verify_Introduction_to_Cyber_Security.pdf
+2026-05-24T22:27:17 | extraction.started | workflow=verify path=data\uploads\verify_Introduction_to_Cyber_Security.pdf
+2026-05-24T22:27:17 | extraction.completed | workflow=verify certID=INFOSYS-2026-5D195DAD issuerID=INFOSYS
+2026-05-24T22:27:17 | verify_pdf.validation_started | certID=INFOSYS-2026-5D195DAD
+2026-05-24T22:27:17 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-5D195DAD
+2026-05-24T22:27:17 | engine.started | command=verify INFOSYS-2026-5D195DAD NITYAASHREE D R Infosys Springboard General Credential General February 20, 2026 Not Applicable 
+2026-05-24T22:27:21 | engine.completed | command=verify returncode=0
+2026-05-24T22:27:21 | verify_pdf.completed | certID=INFOSYS-2026-5D195DAD decision=TAMPERED: one or more forensic verification checks failed. authentic=False riskScore=100.0
+2026-05-24T22:33:48 | request.received | method=POST path=/api/verify_pdf
+2026-05-24T22:33:48 | upload.received | workflow=verify
+2026-05-24T22:33:48 | upload.read_started | workflow=verify bytes=48140
+2026-05-24T22:33:48 | upload.file_saved | workflow=verify filename=Tampered_Certificate.pdf path=data\uploads\verify_Tampered_Certificate.pdf
+2026-05-24T22:33:48 | extraction.started | workflow=verify path=data\uploads\verify_Tampered_Certificate.pdf
+2026-05-24T22:33:53 | extraction.completed | workflow=verify certID=INFOSYS-2026-DA3CF8E8 issuerID=INFOSYS
+2026-05-24T22:33:53 | verify_pdf.validation_started | certID=INFOSYS-2026-DA3CF8E8
+2026-05-24T22:33:53 | verify_pdf.correlated_record | extractedCertID=INFOSYS-2026-DA3CF8E8 matchedCertID=INFOSYS-2026-504D38C3 method=field_correlation
+2026-05-24T22:33:53 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-504D38C3
+2026-05-24T22:33:53 | engine.started | command=verify INFOSYS-2026-504D38C3 KISHAN N LAD Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable CREDSURE|CERT_ID=INFOSYS-2026-504D38C3|HASH=b82b3f4faefe961e6ccbaf165fef14890896d1d9a724eea51544810ff179fba4|SIGNATURE=583ecfd51b39179e327e27c8ad384e4861aba0797a68634efd5ba5e9023bc55a
+2026-05-24T22:33:56 | engine.completed | command=verify returncode=0
+2026-05-24T22:33:56 | verify_pdf.completed | certID=INFOSYS-2026-504D38C3 decision=TAMPERED: one or more forensic verification checks failed. authentic=False riskScore=65.0
+2026-05-25T13:49:15 | request.received | method=POST path=/api/verify_pdf
+2026-05-25T13:49:15 | upload.received | workflow=verify
+2026-05-25T13:49:15 | upload.read_started | workflow=verify bytes=48124
+2026-05-25T13:49:15 | upload.file_saved | workflow=verify filename=Tampered_Certificate.pdf path=data\uploads\verify_Tampered_Certificate.pdf
+2026-05-25T13:49:15 | extraction.started | workflow=verify path=data\uploads\verify_Tampered_Certificate.pdf
+2026-05-25T13:49:29 | extraction.completed | workflow=verify certID=INFOSYS-2026-DA3CF8E8 issuerID=INFOSYS
+2026-05-25T13:49:29 | verify_pdf.validation_started | certID=INFOSYS-2026-DA3CF8E8
+2026-05-25T13:49:29 | verify_pdf.correlated_record | extractedCertID=INFOSYS-2026-DA3CF8E8 matchedCertID=INFOSYS-2026-504D38C3 method=field_correlation
+2026-05-25T13:49:29 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-504D38C3
+2026-05-25T13:49:29 | engine.started | command=verify INFOSYS-2026-504D38C3 KISHAN N LAD Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable CREDSURE|CERT_ID=INFOSYS-2026-504D38C3|HASH=b82b3f4faefe961e6ccbaf165fef14890896d1d9a724eea51544810ff179fba4|SIGNATURE=583ecfd51b39179e327e27c8ad384e4861aba0797a68634efd5ba5e9023bc55a
+2026-05-25T13:49:41 | engine.completed | command=verify returncode=0
+2026-05-25T13:49:41 | verify_pdf.completed | certID=INFOSYS-2026-504D38C3 decision=TAMPERED: one or more forensic verification checks failed. authentic=False riskScore=65.0
+2026-05-25T13:50:35 | request.received | method=POST path=/api/issue_pdf
+2026-05-25T13:50:35 | upload.received | workflow=issue
+2026-05-25T13:50:35 | upload.read_started | workflow=issue bytes=230496
+2026-05-25T13:50:35 | upload.file_saved | workflow=issue filename=Fundamentals_Of_Information_Security.pdf path=data\uploads\issue_Fundamentals_Of_Information_Security.pdf
+2026-05-25T13:50:35 | extraction.started | workflow=issue path=data\uploads\issue_Fundamentals_Of_Information_Security.pdf
+2026-05-25T13:50:40 | extraction.completed | workflow=issue certID=INFOSYS-2026-5D195DAD issuerID=INFOSYS
+2026-05-25T13:50:40 | issue_pdf.validation_started | certID=INFOSYS-2026-5D195DAD issuerID=INFOSYS
+2026-05-25T13:50:40 | issue_pdf.blockchain_issue_started | certID=INFOSYS-2026-5D195DAD issuerID=INFOSYS
+2026-05-25T13:50:40 | engine.started | command=issue INFOSYS INFOSYS-2026-5D195DAD NITYAASHREE D R Infosys Springboard General Credential General February 20, 2026 Not Applicable
+2026-05-25T13:50:59 | engine.completed | command=issue returncode=0
+2026-05-25T13:51:02 | issue_pdf.completed | certID=INFOSYS-2026-5D195DAD generated=storage\certificates\generated\INFOSYS-2026-5D195DAD.pdf
+2026-05-25T13:57:06 | request.received | method=POST path=/api/verify_pdf
+2026-05-25T13:57:06 | upload.received | workflow=verify
+2026-05-25T13:57:06 | upload.read_started | workflow=verify bytes=44753
+2026-05-25T13:57:06 | upload.file_saved | workflow=verify filename=Tampered_Certificate_1.pdf path=data\uploads\verify_Tampered_Certificate_1.pdf
+2026-05-25T13:57:06 | extraction.started | workflow=verify path=data\uploads\verify_Tampered_Certificate_1.pdf
+2026-05-25T13:57:06 | extraction.failed | workflow=verify error=No selectable text found in PDF. Please upload a text-based PDF.
+2026-05-25T13:57:06 | verify_pdf.failed | stage=upload_or_extract error=No selectable text found in PDF. Please upload a text-based PDF.
+2026-05-25T13:57:30 | request.received | method=POST path=/api/issue_pdf
+2026-05-25T13:57:30 | upload.received | workflow=issue
+2026-05-25T13:57:30 | upload.read_started | workflow=issue bytes=230496
+2026-05-25T13:57:30 | upload.file_saved | workflow=issue filename=Fundamentals_Of_Information_Security.pdf path=data\uploads\issue_Fundamentals_Of_Information_Security.pdf
+2026-05-25T13:57:30 | extraction.started | workflow=issue path=data\uploads\issue_Fundamentals_Of_Information_Security.pdf
+2026-05-25T13:57:33 | extraction.completed | workflow=issue certID=INFOSYS-2026-5D195DAD issuerID=INFOSYS
+2026-05-25T13:57:33 | issue_pdf.validation_started | certID=INFOSYS-2026-5D195DAD issuerID=INFOSYS
+2026-05-25T13:57:33 | issue_pdf.blockchain_issue_started | certID=INFOSYS-2026-5D195DAD issuerID=INFOSYS
+2026-05-25T13:57:33 | engine.started | command=issue INFOSYS INFOSYS-2026-5D195DAD NITYAASHREE D R Infosys Springboard General Credential General February 20, 2026 Not Applicable
+2026-05-25T13:57:40 | engine.completed | command=issue returncode=0
+2026-05-25T13:57:41 | issue_pdf.completed | certID=INFOSYS-2026-5D195DAD generated=storage\certificates\generated\INFOSYS-2026-5D195DAD.pdf
+2026-05-25T13:57:58 | request.received | method=POST path=/api/verify_pdf
+2026-05-25T13:57:58 | upload.received | workflow=verify
+2026-05-25T13:57:58 | upload.read_started | workflow=verify bytes=44753
+2026-05-25T13:57:58 | upload.file_saved | workflow=verify filename=Tampered_Certificate_1.pdf path=data\uploads\verify_Tampered_Certificate_1.pdf
+2026-05-25T13:57:58 | extraction.started | workflow=verify path=data\uploads\verify_Tampered_Certificate_1.pdf
+2026-05-25T13:57:58 | extraction.failed | workflow=verify error=No selectable text found in PDF. Please upload a text-based PDF.
+2026-05-25T13:57:58 | verify_pdf.failed | stage=upload_or_extract error=No selectable text found in PDF. Please upload a text-based PDF.
+2026-05-25T13:58:10 | request.received | method=POST path=/api/verify_pdf
+2026-05-25T13:58:10 | upload.received | workflow=verify
+2026-05-25T13:58:10 | upload.read_started | workflow=verify bytes=48124
+2026-05-25T13:58:10 | upload.file_saved | workflow=verify filename=Tampered_Certificate.pdf path=data\uploads\verify_Tampered_Certificate.pdf
+2026-05-25T13:58:10 | extraction.started | workflow=verify path=data\uploads\verify_Tampered_Certificate.pdf
+2026-05-25T13:58:15 | extraction.completed | workflow=verify certID=INFOSYS-2026-DA3CF8E8 issuerID=INFOSYS
+2026-05-25T13:58:15 | verify_pdf.validation_started | certID=INFOSYS-2026-DA3CF8E8
+2026-05-25T13:58:15 | verify_pdf.correlated_record | extractedCertID=INFOSYS-2026-DA3CF8E8 matchedCertID=INFOSYS-2026-504D38C3 method=field_correlation
+2026-05-25T13:58:15 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-504D38C3
+2026-05-25T13:58:15 | engine.started | command=verify INFOSYS-2026-504D38C3 KISHAN N LAD Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable CREDSURE|CERT_ID=INFOSYS-2026-504D38C3|HASH=b82b3f4faefe961e6ccbaf165fef14890896d1d9a724eea51544810ff179fba4|SIGNATURE=583ecfd51b39179e327e27c8ad384e4861aba0797a68634efd5ba5e9023bc55a
+2026-05-25T13:58:20 | engine.completed | command=verify returncode=0
+2026-05-25T13:58:20 | verify_pdf.completed | certID=INFOSYS-2026-504D38C3 decision=TAMPERED: one or more forensic verification checks failed. authentic=False riskScore=65.0
+2026-05-25T13:58:59 | request.received | method=POST path=/api/verify_pdf
+2026-05-25T13:58:59 | upload.received | workflow=verify
+2026-05-25T13:58:59 | upload.read_started | workflow=verify bytes=226198
+2026-05-25T13:58:59 | upload.file_saved | workflow=verify filename=C___IPL_Certificate.pdf path=data\uploads\verify_C___IPL_Certificate.pdf
+2026-05-25T13:58:59 | extraction.started | workflow=verify path=data\uploads\verify_C___IPL_Certificate.pdf
+2026-05-25T13:59:01 | extraction.completed | workflow=verify certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-25T13:59:01 | verify_pdf.validation_started | certID=INFOSYS-2026-504D38C3
+2026-05-25T13:59:01 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-504D38C3
+2026-05-25T13:59:01 | engine.started | command=verify INFOSYS-2026-504D38C3 NITYAASHREE D R Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable {"@context":["https://www.w3.org/2018/credentials/v1","https://verify.onwingspan.com/certificate-context.json"],"type":["VerifiableCredential"],"issuer":"did:web:sunbirdrc.dev/vc/skill","issuanceDate":"2026-04-14T07:23:47.439Z","credentialSubject":{"type":"Person","issuedTo":"NITYAASHREE D R","course":"C++ Programming Course","completedOn":"2026-04-13T12:14:06Z"},"proof":{"type":"Ed25519Signature2018","created":"2026-04-14T07:23:47Z","verificationMethod":"did:india","proofPurpose":"assertionMethod","jws":"eyJhbGciOiJFZERTQSIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il19..v30Vr7Lf4hYPEJyC1Hzio19ANLEDCymr3uiyIC68mm_eaE1p4JjbkcWTyFeTkk0clMWU5PCaVFHEQ8e7jiQ3Bg"}}
+2026-05-25T13:59:04 | engine.completed | command=verify returncode=0
+2026-05-25T13:59:04 | verify_pdf.completed | certID=INFOSYS-2026-504D38C3 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-25T13:59:38 | request.received | method=POST path=/api/issue_pdf
+2026-05-25T13:59:38 | upload.received | workflow=issue
+2026-05-25T13:59:38 | upload.read_started | workflow=issue bytes=44753
+2026-05-25T13:59:38 | upload.file_saved | workflow=issue filename=Tampered_Certificate_1.pdf path=data\uploads\issue_Tampered_Certificate_1.pdf
+2026-05-25T13:59:38 | extraction.started | workflow=issue path=data\uploads\issue_Tampered_Certificate_1.pdf
+2026-05-25T13:59:38 | extraction.failed | workflow=issue error=No selectable text found in PDF. Please upload a text-based PDF.
+2026-05-25T13:59:38 | issue_pdf.failed | stage=upload_or_extract error=No selectable text found in PDF. Please upload a text-based PDF.
+2026-05-25T13:59:55 | request.received | method=POST path=/api/verify_pdf
+2026-05-25T13:59:55 | upload.received | workflow=verify
+2026-05-25T13:59:55 | upload.read_started | workflow=verify bytes=44753
+2026-05-25T13:59:55 | upload.file_saved | workflow=verify filename=Tampered_Certificate_1.pdf path=data\uploads\verify_Tampered_Certificate_1.pdf
+2026-05-25T13:59:55 | extraction.started | workflow=verify path=data\uploads\verify_Tampered_Certificate_1.pdf
+2026-05-25T13:59:55 | extraction.failed | workflow=verify error=No selectable text found in PDF. Please upload a text-based PDF.
+2026-05-25T13:59:55 | verify_pdf.failed | stage=upload_or_extract error=No selectable text found in PDF. Please upload a text-based PDF.
+2026-05-25T14:08:05 | request.received | method=POST path=/api/verify_pdf
+2026-05-25T14:08:05 | upload.received | workflow=verify
+2026-05-25T14:08:05 | upload.read_started | workflow=verify bytes=226198
+2026-05-25T14:08:06 | upload.file_saved | workflow=verify filename=C___IPL_Certificate.pdf path=data\uploads\verify_C___IPL_Certificate.pdf
+2026-05-25T14:08:06 | extraction.started | workflow=verify path=data\uploads\verify_C___IPL_Certificate.pdf
+2026-05-25T14:08:08 | extraction.completed | workflow=verify certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-25T14:08:08 | verify_pdf.validation_started | certID=INFOSYS-2026-504D38C3
+2026-05-25T14:08:08 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-504D38C3
+2026-05-25T14:08:08 | engine.started | command=verify INFOSYS-2026-504D38C3 NITYAASHREE D R Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable {"@context":["https://www.w3.org/2018/credentials/v1","https://verify.onwingspan.com/certificate-context.json"],"type":["VerifiableCredential"],"issuer":"did:web:sunbirdrc.dev/vc/skill","issuanceDate":"2026-04-14T07:23:47.439Z","credentialSubject":{"type":"Person","issuedTo":"NITYAASHREE D R","course":"C++ Programming Course","completedOn":"2026-04-13T12:14:06Z"},"proof":{"type":"Ed25519Signature2018","created":"2026-04-14T07:23:47Z","verificationMethod":"did:india","proofPurpose":"assertionMethod","jws":"eyJhbGciOiJFZERTQSIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il19..v30Vr7Lf4hYPEJyC1Hzio19ANLEDCymr3uiyIC68mm_eaE1p4JjbkcWTyFeTkk0clMWU5PCaVFHEQ8e7jiQ3Bg"}}
+2026-05-25T14:08:13 | engine.completed | command=verify returncode=0
+2026-05-25T14:08:13 | verify_pdf.completed | certID=INFOSYS-2026-504D38C3 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-25T14:08:25 | request.received | method=POST path=/api/verify_pdf
+2026-05-25T14:08:25 | upload.received | workflow=verify
+2026-05-25T14:08:25 | upload.read_started | workflow=verify bytes=48124
+2026-05-25T14:08:25 | upload.file_saved | workflow=verify filename=Tampered_Certificate.pdf path=data\uploads\verify_Tampered_Certificate.pdf
+2026-05-25T14:08:25 | extraction.started | workflow=verify path=data\uploads\verify_Tampered_Certificate.pdf
+2026-05-25T14:08:29 | extraction.completed | workflow=verify certID=INFOSYS-2026-DA3CF8E8 issuerID=INFOSYS
+2026-05-25T14:08:29 | verify_pdf.validation_started | certID=INFOSYS-2026-DA3CF8E8
+2026-05-25T14:08:29 | verify_pdf.correlated_record | extractedCertID=INFOSYS-2026-DA3CF8E8 matchedCertID=INFOSYS-2026-504D38C3 method=field_correlation
+2026-05-25T14:08:29 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-504D38C3
+2026-05-25T14:08:29 | engine.started | command=verify INFOSYS-2026-504D38C3 KISHAN N LAD Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable CREDSURE|CERT_ID=INFOSYS-2026-504D38C3|HASH=b82b3f4faefe961e6ccbaf165fef14890896d1d9a724eea51544810ff179fba4|SIGNATURE=583ecfd51b39179e327e27c8ad384e4861aba0797a68634efd5ba5e9023bc55a
+2026-05-25T14:08:33 | engine.completed | command=verify returncode=0
+2026-05-25T14:08:33 | verify_pdf.completed | certID=INFOSYS-2026-504D38C3 decision=TAMPERED: one or more forensic verification checks failed. authentic=False riskScore=65.0
+2026-05-25T14:08:43 | request.received | method=GET path=/api/analytics
+2026-05-25T14:08:43 | request.received | method=GET path=/api/certificates
+2026-05-25T14:08:43 | certificates.completed | count=12
+2026-05-25T14:08:43 | request.received | method=GET path=/api/activity
+2026-05-25T14:14:25 | request.received | method=POST path=/api/issue_pdf
+2026-05-25T14:14:25 | upload.received | workflow=issue
+2026-05-25T14:14:25 | upload.read_started | workflow=issue bytes=226198
+2026-05-25T14:14:25 | upload.file_saved | workflow=issue filename=C___IPL_Certificate.pdf path=data\uploads\issue_C___IPL_Certificate.pdf
+2026-05-25T14:14:25 | extraction.started | workflow=issue path=data\uploads\issue_C___IPL_Certificate.pdf
+2026-05-25T14:14:27 | extraction.completed | workflow=issue certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-25T14:14:27 | issue_pdf.validation_started | certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-25T14:14:27 | issue_pdf.blockchain_issue_started | certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-25T14:14:27 | engine.started | command=issue INFOSYS INFOSYS-2026-504D38C3 NITYAASHREE D R Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable
+2026-05-25T14:14:30 | engine.completed | command=issue returncode=0
+2026-05-25T14:14:31 | issue_pdf.completed | certID=INFOSYS-2026-504D38C3 generated=storage\certificates\generated\INFOSYS-2026-504D38C3.pdf
+2026-05-25T14:14:57 | request.received | method=POST path=/api/verify_pdf
+2026-05-25T14:14:57 | upload.received | workflow=verify
+2026-05-25T14:14:57 | upload.read_started | workflow=verify bytes=226198
+2026-05-25T14:14:57 | upload.file_saved | workflow=verify filename=C___IPL_Certificate.pdf path=data\uploads\verify_C___IPL_Certificate.pdf
+2026-05-25T14:14:57 | extraction.started | workflow=verify path=data\uploads\verify_C___IPL_Certificate.pdf
+2026-05-25T14:14:59 | extraction.completed | workflow=verify certID=INFOSYS-2026-504D38C3 issuerID=INFOSYS
+2026-05-25T14:14:59 | verify_pdf.validation_started | certID=INFOSYS-2026-504D38C3
+2026-05-25T14:14:59 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-504D38C3
+2026-05-25T14:14:59 | engine.started | command=verify INFOSYS-2026-504D38C3 NITYAASHREE D R Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable {"@context":["https://www.w3.org/2018/credentials/v1","https://verify.onwingspan.com/certificate-context.json"],"type":["VerifiableCredential"],"issuer":"did:web:sunbirdrc.dev/vc/skill","issuanceDate":"2026-04-14T07:23:47.439Z","credentialSubject":{"type":"Person","issuedTo":"NITYAASHREE D R","course":"C++ Programming Course","completedOn":"2026-04-13T12:14:06Z"},"proof":{"type":"Ed25519Signature2018","created":"2026-04-14T07:23:47Z","verificationMethod":"did:india","proofPurpose":"assertionMethod","jws":"eyJhbGciOiJFZERTQSIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il19..v30Vr7Lf4hYPEJyC1Hzio19ANLEDCymr3uiyIC68mm_eaE1p4JjbkcWTyFeTkk0clMWU5PCaVFHEQ8e7jiQ3Bg"}}
+2026-05-25T14:15:02 | engine.completed | command=verify returncode=0
+2026-05-25T14:15:02 | verify_pdf.completed | certID=INFOSYS-2026-504D38C3 decision=AUTHENTIC: blockchain, hash, signature, and fields match. authentic=True riskScore=0.0
+2026-05-25T14:15:24 | request.received | method=POST path=/api/verify_pdf
+2026-05-25T14:15:24 | upload.received | workflow=verify
+2026-05-25T14:15:24 | upload.read_started | workflow=verify bytes=48124
+2026-05-25T14:15:24 | upload.file_saved | workflow=verify filename=Tampered_Certificate.pdf path=data\uploads\verify_Tampered_Certificate.pdf
+2026-05-25T14:15:24 | extraction.started | workflow=verify path=data\uploads\verify_Tampered_Certificate.pdf
+2026-05-25T14:15:28 | extraction.completed | workflow=verify certID=INFOSYS-2026-DA3CF8E8 issuerID=INFOSYS
+2026-05-25T14:15:28 | verify_pdf.validation_started | certID=INFOSYS-2026-DA3CF8E8
+2026-05-25T14:15:28 | verify_pdf.correlated_record | extractedCertID=INFOSYS-2026-DA3CF8E8 matchedCertID=INFOSYS-2026-504D38C3 method=field_correlation
+2026-05-25T14:15:28 | verify_pdf.blockchain_lookup_started | certID=INFOSYS-2026-504D38C3
+2026-05-25T14:15:28 | engine.started | command=verify INFOSYS-2026-504D38C3 KISHAN N LAD Infosys Springboard C++ Programming Course General April 14, 2026 Not Applicable CREDSURE|CERT_ID=INFOSYS-2026-504D38C3|HASH=b82b3f4faefe961e6ccbaf165fef14890896d1d9a724eea51544810ff179fba4|SIGNATURE=583ecfd51b39179e327e27c8ad384e4861aba0797a68634efd5ba5e9023bc55a
+2026-05-25T14:15:32 | engine.completed | command=verify returncode=0
+2026-05-25T14:15:32 | verify_pdf.completed | certID=INFOSYS-2026-504D38C3 decision=TAMPERED: one or more forensic verification checks failed. authentic=False riskScore=65.0
+2026-05-25T14:16:04 | request.received | method=GET path=/api/analytics
+2026-05-25T14:16:04 | request.received | method=GET path=/api/activity
+2026-05-25T14:16:04 | request.received | method=GET path=/api/certificates
+2026-05-25T14:16:04 | certificates.completed | count=12

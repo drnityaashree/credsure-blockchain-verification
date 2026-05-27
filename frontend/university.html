@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trusted Issuer Portal | CredSure</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="shell">
+        <header class="nav">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">CS</span>
+                <div><strong>CredSure</strong><span>Trusted Issuer Portal</span></div>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a class="active" href="university.html">Issuer Portal</a>
+                <a href="verify.html">Verify Certificate</a>
+                <a href="resume.html">Resume Check</a>
+                <a href="audit.html">Audit Dashboard</a>
+            </nav>
+        </header>
+
+        <main class="section">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">Authority Nodes & Certificate Issuance</p>
+                    <h2>Register original credentials on the blockchain.</h2>
+                </div>
+                <p>Upload official certificate PDFs directly. The C++ forensic ledger will extract fields, sign the record with the private key of the authority node, and mine an immutable block.</p>
+            </div>
+
+            <!-- Issuer Node Selector -->
+            <div class="card" style="margin-bottom: 24px;">
+                <h3>Authority Node Selection</h3>
+                <p class="muted" style="margin-bottom: 16px;">Select which trusted credential authority node is signing and registering this issuance.</p>
+                <div class="form-group" style="max-width: 480px; margin-bottom: 0;">
+                    <label for="issuerSelect">Signing Authority Node</label>
+                    <select id="issuerSelect">
+                        <option value="BNMIT">BNMIT CSE Department (Authority Node)</option>
+                        <option value="NPTEL">NPTEL Online Certification (Authority Node)</option>
+                        <option value="COURSERA">Coursera Academic Partners (Authority Node)</option>
+                        <option value="UDEMY">Udemy Academy Trust Node (Authority Node)</option>
+                        <option value="INFOSYS">Infosys Springboard (Authority Node)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="portal">
+                <!-- Dropzone -->
+                <div style="display: grid; gap: 20px;">
+                    <label class="upload-card" id="issueDrop">
+                        <input id="issuePdf" type="file" accept="application/pdf,.pdf">
+                        <div>
+                            <span class="upload-icon">⬆</span>
+                            <h2>Upload Original Certificate PDF</h2>
+                            <p class="muted">Drag and drop the official issuer PDF here, or click to browse files.</p>
+                            <span class="btn primary">Choose Original PDF</span>
+                        </div>
+                    </label>
+
+                    <!-- Live Stepper Progress -->
+                    <div class="card hidden" id="stepperCard">
+                        <h3>Blockchain Issuance Process</h3>
+                        <div class="chain" style="margin-top: 16px; padding: 0; gap: 12px;">
+                            <div class="block" id="step1" style="animation: none; opacity: 0.5;">
+                                <span class="block-icon">01</span>
+                                <div><strong>Extracting PDF Data</strong><br><small>Running structural text parsing</small></div>
+                                <span class="pill info" id="step1Status">Waiting</span>
+                            </div>
+                            <div class="block" id="step2" style="animation: none; opacity: 0.5;">
+                                <span class="block-icon">02</span>
+                                <div><strong>Generating Document Hash</strong><br><small>Recomputing SHA-256 fingerprint</small></div>
+                                <span class="pill info" id="step2Status">Waiting</span>
+                            </div>
+                            <div class="block" id="step3" style="animation: none; opacity: 0.5;">
+                                <span class="block-icon">03</span>
+                                <div><strong>Signing & Blockchain Mining</strong><br><small>Verifying node signature & solving proof-of-work</small></div>
+                                <span class="pill info" id="step3Status">Waiting</span>
+                            </div>
+                            <div class="block" id="step4" style="animation: none; opacity: 0.5;">
+                                <span class="block-icon">04</span>
+                                <div><strong>Generating QR Code</strong><br><small>Generating visual QR verification proof</small></div>
+                                <span class="pill info" id="step4Status">Waiting</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Status & Diffs -->
+                <aside class="result-panel">
+                    <div class="result-card" id="issueStatus">
+                        <div class="status-title">
+                            <div>
+                                <p class="eyebrow">Issuance Status</p>
+                                <h3>Waiting for original PDF</h3>
+                            </div>
+                            <span class="pill warn">Ready</span>
+                        </div>
+                        <p class="muted">Fields will be extracted automatically. No manual certificate typing is required.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Extracted Record Details</h3>
+                        <div class="kv" id="issueFields" style="margin-top: 14px;">
+                            <div class="muted" style="padding: 10px 0; text-align: center;">Upload a PDF to view extracted fields.</div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>QR Verification Payload</h3>
+                        <p class="mono muted" id="issueQr" style="word-break: break-all; margin-top: 10px; padding: 12px; background: rgba(0,0,0,0.2); border-radius: var(--radius); font-size: 12px;">
+                            Issued QR payload will appear here after mining completes.
+                        </p>
+                    </div>
+                </aside>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>CredSure © 2026 — Blockchain Forensic Verification Ecosystem • Built with C++17</p>
+        </footer>
+    </div>
+    <div id="toast" class="toast hidden"></div>
+    <script src="js/portal.js"></script>
+</body>
+</html>

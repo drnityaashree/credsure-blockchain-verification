@@ -1,0 +1,4 @@
+SYSTEM_TIME|BNMIT-2026-CSE-001|ISSUE_CERTIFICATE|ISSUED|0|127.0.0.1|Certificate issued, hashed, signed, mined, and QR payload generated.
+2026-05-14T10:12:43|BNMIT-2026-CSE-001|VERIFY_CERTIFICATE|TAMPERED|95|127.0.0.1|TAMPERED: one or more forensic verification checks failed.
+SYSTEM_TIME|BNMIT-2026-CSE-001|ISSUE_CERTIFICATE|ISSUED|0|127.0.0.1|Certificate issued, hashed, signed, mined, and QR payload generated.
+2026-05-16T20:12:57|BNMIT-2026-CSE-001|VERIFY_CERTIFICATE|TAMPERED|95|127.0.0.1|TAMPERED: one or more forensic verification checks failed.

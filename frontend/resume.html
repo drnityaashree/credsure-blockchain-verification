@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Fraud Screening | CredSure</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="shell">
+        <header class="nav">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">CS</span>
+                <div><strong>CredSure</strong><span>Resume Fraud Detection</span></div>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="university.html">Issuer Portal</a>
+                <a href="verify.html">Verify Certificate</a>
+                <a class="active" href="resume.html">Resume Check</a>
+                <a href="audit.html">Audit Dashboard</a>
+            </nav>
+        </header>
+
+        <main class="section">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">Candidate Screening Engine</p>
+                    <h2>Screen resumes against blockchain evidence.</h2>
+                </div>
+                <p>Upload a candidate's resume PDF or text file. CredSure's forensic engine extracts claimed certificate IDs, GPAs, names, and issuers, and automatically verifies them against the blockchain ledger to calculate a candidate Trust Score.</p>
+            </div>
+
+            <div class="portal">
+                <!-- Dropzone -->
+                <div style="display: grid; gap: 20px;">
+                    <label class="upload-card" id="resumeDrop">
+                        <input id="resumeFile" type="file" accept="application/pdf,.pdf,.txt,text/plain">
+                        <div>
+                            <span class="upload-icon">📄</span>
+                            <h2>Upload Candidate Resume</h2>
+                            <p class="muted">Drag and drop the resume PDF or TXT here, or click to choose.</p>
+                            <span class="btn primary">Scan Resume</span>
+                        </div>
+                    </label>
+
+                    <!-- Trust Score Card -->
+                    <div class="result-card" id="resumeStatus">
+                        <div class="status-title">
+                            <div>
+                                <p class="eyebrow">Resume Screening</p>
+                                <h3>Waiting for resume upload</h3>
+                            </div>
+                            <span class="pill warn">Ready</span>
+                        </div>
+                        <p class="muted">The result will show a candidate Trust Score, Fraud Risk level, number of matched credentials, and suspicious claims.</p>
+                    </div>
+                </div>
+
+                <!-- Claims & Checks Panel -->
+                <aside class="result-panel">
+                    <div class="card">
+                        <h3>Credential Checks</h3>
+                        <p class="muted" style="font-size: 12px; margin-bottom: 12px;">Individual certificate IDs matched against the blockchain ledger.</p>
+                        <div class="table-list" id="resumeChecks">
+                            <article class="record">
+                                <div>
+                                    <strong>No resume analyzed yet</strong>
+                                    <small>Upload a resume to extract and verify certificate claims.</small>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Suspicious Claims & Discrepancies</h3>
+                        <p class="muted" style="font-size: 12px; margin-bottom: 12px;">Mismatched names, grades, or fake certificate IDs will be flagged here.</p>
+                        <div class="evidence-list" id="resumeClaims">
+                            <div class="evidence">
+                                <strong>System Ready</strong>
+                                <p class="muted">No discrepancies detected yet.</p>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>CredSure © 2026 — Blockchain Forensic Verification Ecosystem • Built with C++17</p>
+        </footer>
+    </div>
+    <div id="toast" class="toast hidden"></div>
+    <script src="js/portal.js"></script>
+</body>
+</html>

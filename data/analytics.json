@@ -1,0 +1,12 @@
+{
+  "total_certificates": 2,
+  "total_universities": 2,
+  "total_scans": 13,
+  "total_verifications": 8,
+  "tamper_attempts": 0,
+  "fraud_alerts": 2,
+  "blockchain_size_kb": 3,
+  "avg_trust_score": 84.5,
+  "most_active_node": "System",
+  "health_score": 84
+}

@@ -1,0 +1,16 @@
+CredSure Forensic Verification Report
+Certificate ID: BNMIT-2026-CSE-010
+Timestamp: 2026-05-13T23:47:07
+Decision: TAMPERED: one or more forensic verification checks failed.
+Authentic: NO
+Blockchain Valid: YES
+Hash Matched: NO
+Signature Valid: NO
+Risk Score: 100%
+
+Summary: Certificate ID does not exist in the immutable ledger.
+
+Field-Level Differences
+- Certificate ID
+  Original: Not found in blockchain
+  Uploaded: BNMIT-2026-CSE-010

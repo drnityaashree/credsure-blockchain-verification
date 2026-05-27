@@ -1,0 +1,14 @@
+CredSure Forensic Verification Report
+Certificate ID: PDF-2026-ANANYA
+Timestamp: 2026-05-20T23:27:16
+Decision: AUTHENTIC: blockchain, hash, signature, and fields match.
+Authentic: YES
+Blockchain Valid: YES
+Hash Matched: YES
+Signature Valid: YES
+Risk Score: 0%
+
+Summary: No forensic deviation found between uploaded certificate and blockchain record.
+
+Field-Level Differences
+- None

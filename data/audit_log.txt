@@ -1,0 +1,85 @@
+------------------------------------------------------
+[Sun May 10 09:43:25 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 09:45:42 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 09:50:33 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 09:56:47 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:00:33 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:00:46 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:37:53 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:37:53 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:42:12 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:42:12 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:42:18 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:42:18 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:42:23 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:42:23 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:42:28 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:42:28 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------
+------------------------------------------------------
+[Sun May 10 10:47:40 2026] SECURITY EVENT: CRITICAL_TAMPER
+Block Index: 1
+Details:     Hash mismatch for student: Nityaashree D R
+------------------------------------------------------

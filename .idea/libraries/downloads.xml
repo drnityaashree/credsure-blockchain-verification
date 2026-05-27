@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="downloads">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/vcpkg/downloads/PowerShell-7.5.4-win-x64.zip!/" />
+      <root url="jar://$PROJECT_DIR$/vcpkg/downloads/ninja-win-1.13.2.zip!/" />
+      <root url="jar://$PROJECT_DIR$/vcpkg/downloads/cmake-4.2.3-windows-x86_64.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

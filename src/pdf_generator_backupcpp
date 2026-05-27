@@ -1,0 +1,45 @@
+#include "hpdf.h"
+#include "../include/pdf_generator.h"
+#include <iostream>
+
+using namespace std;
+
+// This handles any internal library errors
+void pdf_error_handler(HPDF_STATUS error_no, HPDF_STATUS detail_no, void *user_data) {
+    fprintf(stderr, "INTERNAL PDF ERROR: 0x%04X\n", (unsigned int)error_no);
+}
+
+void generateCertificatePDF(string name, string degree, string university, string id, string hash) {
+    HPDF_Doc pdf = HPDF_New(pdf_error_handler, NULL);
+    if (!pdf) return;
+
+    HPDF_Page page = HPDF_AddPage(pdf);
+    HPDF_Page_SetSize(page, HPDF_PAGE_SIZE_A4, HPDF_PAGE_PORTRAIT);
+
+    HPDF_Page_BeginText(page);
+    
+    // Title
+    HPDF_Page_SetFontAndSize(page, HPDF_GetFont(pdf, "Helvetica-Bold", NULL), 24);
+    HPDF_Page_TextOut(page, 150, 750, "CREDSURE OFFICIAL RECORD");
+
+    // Student Details
+    HPDF_Page_SetFontAndSize(page, HPDF_GetFont(pdf, "Helvetica", NULL), 14);
+    HPDF_Page_TextOut(page, 100, 680, ("Student Name: " + name).c_str());
+    HPDF_Page_TextOut(page, 100, 650, ("Degree: " + degree).c_str());
+    HPDF_Page_TextOut(page, 100, 620, ("University: " + university).c_str());
+    HPDF_Page_TextOut(page, 100, 590, ("ID: " + id).c_str());
+
+    // Blockchain Security Seal
+    HPDF_Page_SetFontAndSize(page, HPDF_GetFont(pdf, "Courier-Bold", NULL), 10);
+    HPDF_Page_TextOut(page, 100, 530, "BLOCKCHAIN AUTHENTICATION HASH:");
+    HPDF_Page_TextOut(page, 100, 515, hash.c_str());
+
+    HPDF_Page_EndText(page);
+
+    // Save as PDF
+    string path = "certs/certificate_" + id + ".pdf";
+    HPDF_SaveToFile(pdf, path.c_str());
+    HPDF_Free(pdf);
+
+    cout << ">>> REAL PDF SUCCESS: Generated at " << path << endl;
+}

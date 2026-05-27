@@ -1,0 +1,24 @@
+# pack-refs with: peeled fully-peeled sorted 
+6ffdbc09a4811160c185892a9b5255e14b653a6e refs/remotes/origin/2_2
+4ae1d5f4c84459f130bf1b1ef4c5c330af8eca5d refs/remotes/origin/2_3
+b423607fe7b1eef2917c1a31ef7d5dbd7b5abd75 refs/remotes/origin/doxygen
+4e61ea47718142eaec1c473065a62614941e9b19 refs/remotes/origin/feature/AutoVersion
+ef497b7085c7f8f8eda5ec7b0363ca67fd9a523b refs/remotes/origin/gh-pages
+a0e4e07cf358409ae2e07672dbefb35ea5ab0654 refs/remotes/origin/gsub
+3467749fd1c0ab6ca6ed424d053b1ea53c1bf67c refs/remotes/origin/master
+9d94f207983f8231eab72eba535ed2a359023178 refs/remotes/origin/pr-159-file-attachment
+8c7b779c4d09a2aa6ad1adaf50244d19e8aa6f52 refs/remotes/origin/uncompressed_1bit
+5421cd299dd14a34abea8f676ca903ff1a9a84f0 refs/tags/RELEASE_2_1_0
+7f9ff9a349061e36f3b301409c0e4ed91de19bb7 refs/tags/RELEASE_2_2_0
+4ae1d5f4c84459f130bf1b1ef4c5c330af8eca5d refs/tags/RELEASE_2_3_0
+5e53811c4caba02169d42bef695876b36b355d0c refs/tags/RELEASE_2_3_0RC1
+0d7edeb9e82e098aadea1f191ea27a271c3a4ae1 refs/tags/RELEASE_2_3_0RC2
+e6fae213911c28bc00bb788f3d5a42913e37fbbe refs/tags/RELEASE_2_3_0RC3
+fdd021c79afaea8b2ae1a1141978ef7265869bed refs/tags/v2.4.0
+6997cf775b2345e3db82ac774fe2931faf348458 refs/tags/v2.4.0-rc1
+9c5d08466902116e956fd3675f91b6dda41380ae refs/tags/v2.4.1
+0eb5cdc5a7b5f2b03de20de7a0a57921f56b59f3 refs/tags/v2.4.2
+8dbcfe470581edc4bc52c3ef132d410e66cadc20 refs/tags/v2.4.3
+0c598becaadaef8e3d12b883f9fc2864a118c12d refs/tags/v2.4.4
+8fe5a738541a04642885fb7a75b2b5b9c5b416fa refs/tags/v2.4.5
+3467749fd1c0ab6ca6ed424d053b1ea53c1bf67c refs/tags/v2.4.6

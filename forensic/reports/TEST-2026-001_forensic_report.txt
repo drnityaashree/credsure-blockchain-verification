@@ -1,0 +1,19 @@
+CredSure Forensic Verification Report
+Certificate ID: TEST-2026-001
+Timestamp: 2026-05-13T22:37:47
+Decision: TAMPERED: one or more forensic verification checks failed.
+Authentic: NO
+Blockchain Valid: YES
+Hash Matched: NO
+Signature Valid: NO
+Risk Score: 65%
+
+Summary: Field-level deviations prove the uploaded document was modified after issuance.
+
+Field-Level Differences
+- GPA / Marks
+  Original: 9.70
+  Uploaded: 9.99
+- PDF SHA256 Hash
+  Original: d4ddf84acffe8063d9bf2b319a8f0d272bef6951b3f69f554a987991459b40d9
+  Uploaded: 4b13843d8fc10612156de87ee97a4a45302c65528603cda9e7a63e858a533e0b

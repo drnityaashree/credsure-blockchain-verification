@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audit Dashboard | CredSure</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="shell">
+        <header class="nav">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">CS</span>
+                <div><strong>CredSure</strong><span>Audit Dashboard</span></div>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="university.html">Issuer Portal</a>
+                <a href="verify.html">Verify Certificate</a>
+                <a href="resume.html">Resume Check</a>
+                <a class="active" href="audit.html">Audit Dashboard</a>
+            </nav>
+        </header>
+
+        <main class="section">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">Security Operations Control</p>
+                    <h2>Fraud Analytics & Blockchain Activity</h2>
+                </div>
+                <button class="btn primary" id="refreshAudit">🔄 Refresh Dashboard</button>
+            </div>
+
+            <!-- Stats Panel -->
+            <div class="stat-row">
+                <article class="stat cyan">
+                    <strong id="statCertificates">0</strong>
+                    <span>Total Blocks</span>
+                </article>
+                <article class="stat green">
+                    <strong id="statIssued">0</strong>
+                    <span>Issued Records</span>
+                </article>
+                <article class="stat red">
+                    <strong id="statFraud">0</strong>
+                    <span>Tamper Events</span>
+                </article>
+                <article class="stat amber">
+                    <strong id="statHealth">100%</strong>
+                    <span>Health Score</span>
+                </article>
+            </div>
+
+            <!-- Dashboard Grid -->
+            <div class="grid-2" style="margin-top: 24px;">
+                <section class="card">
+                    <h3>Blockchain Ledger Explorer</h3>
+                    <p class="muted" style="font-size: 12px; margin-bottom: 16px;">
+                        Interactive view of all blocks stored immutably in the C++ blockchain database.
+                    </p>
+                    <div class="table-list" id="ledgerList">
+                        <article class="record">
+                            <div>
+                                <strong>Genesis Record - System</strong>
+                                <small>Loading blockchain blocks...</small>
+                            </div>
+                            <span class="pill info">Loading</span>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="card">
+                    <h3>Forensic Audit Trail & Activity Feed</h3>
+                    <p class="muted" style="font-size: 12px; margin-bottom: 16px;">
+                        Real-time audit log from the verification engine recording tampered certificate detections and authority issuances.
+                    </p>
+                    <div class="audit-list" id="auditList">
+                        <article class="audit-item">
+                            <strong>System Idle</strong>
+                            <small>No events recorded yet.</small>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>CredSure © 2026 — Blockchain Forensic Verification Ecosystem • Built with C++17</p>
+        </footer>
+    </div>
+    <div id="toast" class="toast hidden"></div>
+    <script src="js/portal.js"></script>
+</body>
+</html>

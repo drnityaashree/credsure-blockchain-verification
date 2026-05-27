@@ -1,0 +1,32 @@
+{
+  "blockchain": [
+    {
+      "blockIndex": 0,
+      "studentName": "Genesis",
+      "degree": "None",
+      "university": "System",
+      "uniqueID": "0",
+      "year": "N/A",
+      "issuingNode": "SYSTEM",
+      "signature": "UNSIGNED",
+      "prevHash": "0",
+      "currentHash": "7725779304",
+      "timestamp": "2026-05-10 00:14:17",
+      "nonce": 0
+    },
+    {
+      "blockIndex": 1,
+      "studentName": "Nityaashree D R",
+      "degree": "BE",
+      "university": "BNMIT",
+      "uniqueID": "116",
+      "year": "2026",
+      "issuingNode": "BNMIT",
+      "signature": "SIG-31323-24797",
+      "prevHash": "7725779304",
+      "currentHash": "1358607881",
+      "timestamp": "2026-05-10 00:17:33",
+      "nonce": 3
+    }
+  ]
+}
